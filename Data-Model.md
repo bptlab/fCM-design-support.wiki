@@ -22,7 +22,7 @@ The designer should specify a case class in every fCM data model. The case class
 **Motivation.**
 
 **References.**
-[[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
+[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
 
 ## D3 - Connect Case Class to Every Other Class.
