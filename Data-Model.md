@@ -67,6 +67,6 @@ In addition, the designer should add goal multiplicities, indicating how many da
 
 
 # References
-[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.
-[Haarmann et al., 2021](https://link.springer.com/content/pdf/10.1007%2F978-3-030-79382-1_18.pdf) Haarmann, S., Montali, M., & Weske, M. (2021, June). Refining Case Models Using Cardinality Constraints. In *International Conference on Advanced Information Systems Engineering* (pp. 296-310). Springer, Cham.
+[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.  
+[[Haarmann et al., 2021]](https://link.springer.com/content/pdf/10.1007%2F978-3-030-79382-1_18.pdf) Haarmann, S., Montali, M., & Weske, M. (2021, June). Refining Case Models Using Cardinality Constraints. In *International Conference on Advanced Information Systems Engineering* (pp. 296-310). Springer, Cham.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.
