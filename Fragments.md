@@ -48,6 +48,9 @@ The process is terminated only because of data objects that are in special state
 
 **References:** [Haarmann, 2020]
 
+# F8 - Use gateways or multiple fragments to model concurrency and decision.
+**Description:** 
+
 # References
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.  
 [[Haarmann et al., 2020]](https://arxiv.org/pdf/2012.02245.pdf) Haarmann, S., Montali, M., & Weske, M. (2020). Technical Report: Refining Case Models Using Cardinality Constraints. arXiv preprint arXiv:2012.02245.  
