@@ -11,8 +11,10 @@ Reference:
 ## Data-driven decisions
 Decisions and process progression are highly dependent on data/knowledge obtained during execution. Knowledge in general, evolves during process execution, i.e., enriching data objects with discovered knowledge.
 
-References: \\
-Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1. \\
+References:  
+
+Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1. 
+
 Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.
 
 
@@ -20,8 +22,10 @@ Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case m
 The goal is to gain knowledge/enrich data objects rather than executing/completing all process tasks. Tasks are "just" used to gain knowledge in a certain state.
 Therefore, the designer should be able to capture this goal with a set of data objects in a certain state (cf. goal state).
 
-References: \\
-Haarmann, S. (2021). WICKR A Joint Semantics for Flexible Business Processes and Data. \\
+References:
+
+Haarmann, S. (2021). WICKR A Joint Semantics for Flexible Business Processes and Data. 
+
 Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.
 
 
@@ -29,4 +33,5 @@ Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consisten
 The process execution is highly dependent on the (tacit) knowledge of a domain expert. This expert decides on the next tasks when different options are available with process data only serving as decision support.
 
 Reference:
-* Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.
+
+Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.
