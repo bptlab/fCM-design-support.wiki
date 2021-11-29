@@ -51,7 +51,31 @@ The process is terminated only because of data objects that are in special state
 # F8 - Use gateways or multiple fragments to model concurrency and decision.
 **Description:** 
 
+# F9 - Minimize complexity.
+**Description:** The designer should model as precise as possible and keep the fragments as small as possible without compromising optionality.
+
+**References:** [Corradini et al., 2018]
+
+# F10 - Limit the use of text annotations.
+**Description:** The designer should limit the use of annotations due to complexity reasons.
+
+**Example:**
+
+**References:** [Corradini et al., 2018]
+
+
+# F11 - Label notation elements.
+**Description:** The designer should label activities with a combination of one verb (present tense) and one object. Data objects should be labeled via a qualified noun and a state in squared brackets. States should be labeled with past participles using active verbs.
+In general, the designer should try to use short, simple and unique keywords for labeling.
+
+**Example:**
+
+**References:** [Corradini et al., 2018]
+
+
+
 # References
+[[Corradini et al., 2018]]() Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable  BPMN models. Data & Knowledge Engineering, 113, 129-154.  
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.  
 [[Haarmann et al., 2020]](https://arxiv.org/pdf/2012.02245.pdf) Haarmann, S., Montali, M., & Weske, M. (2020). Technical Report: Refining Case Models Using Cardinality Constraints. arXiv preprint arXiv:2012.02245.  
 [Hewelt and Weske, 2016] Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.
