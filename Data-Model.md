@@ -25,7 +25,7 @@ The designer should specify a case class in every fCM data model. The case class
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
 
-## D3 - Connect Case Class to Every Other Class.
+## D3 - Connect the Case Class to Every Other Class.
 
 **Description.**
 The designer should directly or indirectly connect every class in the data model to the case class via existential associations. Beyond that, the designer may use any number of additional associations between classes.
