@@ -21,7 +21,7 @@ If applicable, the designer should use state transitions of the case class to in
 **Motivation.**
 
 **References.**
-
+[[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
 ## O3 - Define States for Data Objects.
@@ -34,7 +34,7 @@ The designer should define a state if an activity creates a new data object or i
 **Motivation.**
 
 **References.**
-
+[[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
 ## O4 - Define Meaningful State Labels.
