@@ -14,7 +14,7 @@ References: [Haarmann, 2020], [Hewelt and Weske, 2016]
 
 ## Goal-oriented 
 The goal is to gain knowledge/enrich data objects rather than executing/completing all process tasks. Tasks are "just" used to gain knowledge in a certain state.
-Therefore, the designer should be able to capture this goal with a set of data objects in a certain state (cf. goal state).
+Therefore, the designer should be able to capture this goal with a set of data objects in a certain state (cf. [goal state](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#g1---use-a-disjunctive-normal-form-to-model-goal-states)).
 
 References: [Haarmann, 2020], [Haarmann, 2021]
 
