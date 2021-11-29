@@ -19,7 +19,7 @@ Therefore, the designer should be able to capture this goal with a set of data o
 References: [Haarmann, 2020], [Haarmann, 2021]
 
 
-## Domain Experts' decisions define process 
+## Domain experts' decisions define process 
 The process execution is highly dependent on the (tacit) knowledge of a domain expert. This expert decides on the next tasks when different options are available with process data only serving as decision support.
 
 References: [Hewelt and Weske, 2016]
