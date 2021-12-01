@@ -75,6 +75,21 @@ In general, the designer should try to use short, simple and unique keywords for
 
 **References:** [Corradini et al., 2018]
 
+# F12 - Label notation elements.
+**Description:** The designer should label activities with a combination of one verb (present tense) and one object. Data objects should be labeled via a qualified noun and a state in squared brackets. States should be labeled with past participles using active verbs.
+In general, the designer should try to use short, simple and unique keywords for labeling.
+
+**Example:**
+
+**References:** [Corradini et al., 2018]
+
+# F13 - Distinguish between control flow and data flow.
+**Description:** The designer can use multiple dotted arrows per activity for ingoing/outgoing data flow but only one black arrow to model ingoing/outgoing sequence flow.
+
+**Example:**
+
+**References:** [Hewelt and Weske, 2016], [Haarmann, 2020]
+
 
 
 # References
