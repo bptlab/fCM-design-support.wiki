@@ -7,7 +7,7 @@ Based on the general structure of fCM, the Guidelines are grouped by Guidelines 
 The first four categories represent the four artifacts of fCM and the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. 
 This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a fragments-first approach or whether the OLC is in the foreground first. This preserves the flexibility of the user.
 
-In general, a guideline consists of three necessary components (ID, Name and Description) and three optional components (Example, Motivation and References). This framework is based on the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki#references) who presented modeling guidelines for BPMN. The closeness of fCM to BPMN motivated to adopt some suggestions and extend the framework in other parts.
+In general, a guideline consists of three _required_ components (ID, Name and Description) and three _optional_ components (Example, Motivation and References). This framework is based on the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki#references) who presented modeling guidelines for BPMN. The closeness of fCM to BPMN motivated to adopt some suggestions and extend the framework in other parts.
 * **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first Guideline for Fragments. This is only for easier assignment. 
 * **Name:** A short, concise name for the guideline that briefly tells the designer what it contains.
 * **Description:** This explanation describes the guideline and its content in more detail.
