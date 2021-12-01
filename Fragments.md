@@ -1,5 +1,5 @@
 # Related Work
-Fragment-based case management uses a subset of BPMN elements specifically for modeling fragments [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). Therefore, it is obvious to use modeling guidelines for BPMN as a basis. Based on this, it can be delineated in which parts a good modeling differs from fCM to BPMN due to the fundamental differences of the two approaches. We used the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) as a basis for our work. It is referenced by every guideline that was adopted directly.
+Fragment-based case management uses a subset of BPMN elements specifically for modeling fragments [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). Therefore, it is obvious to use modeling guidelines for BPMN as a basis. Based on this, we can easily research in which parts a good modeling differs from fCM to BPMN due to the fundamental differences of the two approaches. We used the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) as a basis for our work. It is referenced by every guideline that was adopted directly.
 
 # F1 - Use fragments to represent a structured part of the process.
 **Description:**
