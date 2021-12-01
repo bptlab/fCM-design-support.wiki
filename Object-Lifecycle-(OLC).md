@@ -47,6 +47,7 @@ The designer should use meaningful names for each state. State names should be u
 **Motivation.**
 
 **References.**
+[[Avila et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
 
@@ -78,4 +79,6 @@ The designer should distinctly identify which Data Class an OLC corresponds to.
 
 
 # References
+[[Avila et al., 2020]](https://www.emerald.com/insight/content/doi/10.1108/BPMJ-10-2019-0407/full/html)Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review of process modeling guidelines and their empirical support. *Business Process Management Journal.*  
+[[Corradini et al., 2018]](https://www.sciencedirect.com/science/article/pii/S0169023X1630341X?casa_token=vYcQO-A5nPkAAAAA:soTgOefroCga4ulAxCH_t4j1C3aSnUP1PPFs1722WyAzP2mQx9e2BeZSUpYAqTmOSTMNO27Zz8o)Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. *Data & Knowledge Engineering*, 113, 129-154.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.
