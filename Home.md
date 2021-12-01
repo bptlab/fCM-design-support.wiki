@@ -15,6 +15,10 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 * **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
 * **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
 
+# Related Work
+
+
+
 
 
 # References
