@@ -46,7 +46,7 @@ The designer should model one OLC for every single data class in the data model.
 
 
 
-## C5 - Consistency Between Data Objects and Data Class (Fragments and Data Model).
+## C5 - Use Data Objects in Fragments Consistently to the Data Classes in the Data Model.
 
 **Description:**
 For each data object used in any fragment, the designer should model exactly one class in the data model.
