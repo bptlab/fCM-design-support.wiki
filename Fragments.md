@@ -54,6 +54,8 @@ The process is terminated only because of data objects that are in special state
 # F8 - Use gateways or multiple fragments to model concurrency and decision.
 **Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. However, the designer should not use an XOR gateway at the beginning of a fragment. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway.
 
+**Example:**
+
 **Motivation:** Guidelines for using gateways can be found in the work of Corradini et al. Due to complexity reasons we only consider the XOR gateway here. This gateway indicates a decision that has to be made while process execution. Because fCM highly depends on knowledge workers' decision but also includes automated decisions it is recommended to distinguish between them. In order to do so, it is recommended to use different fragments to represent a decision by knowledge workers. XOR-gateways should be only used for automated decisions.
 
 **References:** [Corradini et al., 2018]
