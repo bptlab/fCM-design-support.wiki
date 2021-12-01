@@ -5,18 +5,18 @@ For a given business process, this allows designers to first check whether fCM i
 The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience with modeling or business processes will only be able to use these guidelines to a limited extent.
 Based on the general structure of fCM, the Guidelines are grouped by Guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Objects Lifecylce (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Consistency Checking]().
 The first four categories represent the four artifacts of fCM and the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. 
-This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a fragments-first approach or whether the OLC is in the foreground first. This preserves the flexibility of the user.
+This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a process-first approach or other methodologies (cf. [Hewelt et al., 2018]). This preserves the flexibility of the user.
 
 In general, a guideline consists of three _required_ components (ID, Name and Description) and three _optional_ components (Example, Motivation and References). This framework is based on the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki#references) who presented modeling guidelines for BPMN. The closeness of fCM to BPMN motivated to adopt some suggestions and extend the framework in other parts.
-* **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first Guideline for Fragments. This is only for easier assignment. 
+* **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first guideline for fragments. This is only for easier assignment. 
 * **Name:** A short, concise name for the guideline that briefly tells the designer what it contains.
 * **Description:** This explanation describes the guideline and its content in more detail.
-* **Example:** A bad example and an improved version of it are used to visualize the content of the guideline and make it easier to understand. The examples are all based on the Use Case XYZ. However, it is not always possible to provide an example, so this component is optional.
+* **Example:** It is used to visualize the content of the guideline and make it easier to understand. The examples are all based on the Use Case XYZ. However, it is not always possible to provide an helpful example, so this component is optional.
 * **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
-* **References:** A list of literature for further information. This includes sources that have led to the formulation and reason for existence of the Guideline.
+* **References:** A list of literature for further information. This includes sources that have led to the formulation and reason for existence of the guideline.
 
 
 
 # References
-Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.
+Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.  
 Hewelt, M., Wolff, F., Mandal, S., Pufahl, L., & Weske, M. (2018). Towards a methodology for case model elicitation. In *Enterprise, Business-Process and Information Systems Modeling* (pp. 181-195). Springer, Cham.
