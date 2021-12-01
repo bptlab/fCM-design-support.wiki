@@ -3,7 +3,7 @@ For a given business process, this allows designers to first check whether fCM i
 
 # Guidelines' Structure
 The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience with modeling or business processes will only be able to use these guidelines to a limited extent.
-Based on the general structure of fCM, the Guidelines are grouped by Guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Objects Lifecylce (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Compliance Checking]().
+Based on the general structure of fCM, the Guidelines are grouped by Guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Objects Lifecylce (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Consistency Checking]().
 The first four categories represent the four artifacts of fCM and the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. 
 This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a fragments-first approach or whether the OLC is in the foreground first. This preserves the flexibility of the user.
 
