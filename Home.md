@@ -1,4 +1,4 @@
-This wiki provides an overview of the general characteristics of fragment-based Case Management (fCM) and lists concrete guidelines that support and simplify modeling with this approach. 
+This wiki provides an overview of the [general characteristics of fragment-based Case Management (fCM)](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM) and lists concrete guidelines that support and simplify modeling with this approach. 
 For a given business process, this allows designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. Furthermore, they can be used as a basis for a modeling tool and can be checked automatically. The guidelines thus summarize what constitutes a correct fCM model.
 
 The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience with modeling or business processes will only be able to use these guidelines to a limited extent.
