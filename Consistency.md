@@ -1,4 +1,52 @@
-## C1 - Consistency Between Fragments and Data Model.
+## C1 - Make the Goal State a Subset of the OLCs.
+
+**Description:**
+The designer should assure that all states included in the goal state are also included in the corresponding OLCs.
+
+**Example:**
+
+**References:**
+[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
+
+
+
+## C2 - Use Labels of Data Objects Consistently in OLCs and Fragments.
+
+**Description:**
+The designer should assure that each data object used in a fragment belongs to an OLC. Each state label used for a data object in a fragment should also be modeled as a state in the corresponding OLC.
+
+**Example:**
+
+**References:**
+[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
+
+
+
+## C3 - Use State Transitions of Data Objects Consistently in OLCs and Fragments.
+
+**Description:**
+The designer should assure that each fragment is executable, i.e., each state transition in the fragments should correspond to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".
+
+**Example:**
+
+**References:**
+[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
+
+
+
+## C4 - Use Data Classes Consistently in OLC and Data Model.
+
+**Description:**
+The designer should model one OLC for every single data class in the data model.
+
+**Example:**
+
+**References:**
+[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
+
+
+
+## C5 - Consistency Between Data Objects and Data Class (Fragments and Data Model).
 
 **Description:**
 For each data object used in any fragment, the designer should model exactly one class in the data model.
@@ -12,10 +60,9 @@ Whenever the designer creates data objects of dependent classes in the data mode
 
 
 
-## C2 - Consistency Between OLC and Goal State.
+## C6 - Contextual Object Creation
 
 **Description:**
-All states included in the goal state must be included in the corresponding OLCs.
 
 **Example:**
 
@@ -26,13 +73,19 @@ All states included in the goal state must be included in the corresponding OLCs
 
 
 
-## C3 - Consistency Between OLC and Fragments.
+## C7 -Contextual Batch Processing
 
 **Description:**
-Each fragment must be executable, i.e., each state transition in the fragments has to correspond to a state transition in the related OLC.
 
 **Example:**
 
 **Motivation:**
 
 **References:**
+
+
+
+
+# References
+[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *target*, 1, 1.  
+[[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.
