@@ -16,9 +16,14 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 * **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
 
 # Related Work
+The modeling of business processes can be essentially simplified by so-called guidelines. Furthermore, they support the designer especially in the consistency with the modeling rules and thus maintain and improve the correctness and quality of the model [Mendling]. For these reasons, this topic has been an important issue for years. 
+While Mendling focuses only on seven guidelines that are independent of the modeling language, Alvadira has addressed a more comprehensive list for Business Process Model and Notation (BPMN).
+Corradini et al. introduced a very structured approach and defined a Guideline by an ID, a name, an example and references. Furthermore, the authors emphasize the necessity of guidelines with regard to an automated verification of models with the help of a tool.
+XYZ chooses an approach to define guidelines based on common problems encountered in BPMN models and formulate solutions for them.
 
+With regard to fCM, such guidelines are missing. Although several works compile the way of modeling in an abstract piecewise way (Steohan, HEwelt, ...), a compact and easy to understand overview is missing. Our work provides this overview of guidelines, which serve as a foundation for the design support tool we are developing. For the specification of the guidelines we take Corradini as a basis and extend the components with a motivation []. 
 
-
+% Inhaltlich gibt es überschneidungen mit Corradini im Fragment Teil. Und die anderen xyz............????????
 
 
 # References
