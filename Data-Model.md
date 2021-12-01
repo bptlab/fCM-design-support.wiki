@@ -44,7 +44,7 @@ In addition, the designer should add goal multiplicities, indicating how many da
 
 **Example:**
 
-**References:** [[Haarmann, 2020]]((https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)), [[Haarmann and Weske, 2020]]((https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references))
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
 
 
