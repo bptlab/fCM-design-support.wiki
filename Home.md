@@ -2,8 +2,7 @@ This wiki provides an overview of the general characteristics of fragment-based 
 For a given business process, this allows designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. Furthermore, they can be used as a basis for a modeling tool and can be checked automatically. The guidelines thus summarize what constitutes a correct fCM model.
 
 The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience with modeling or business processes will only be able to use these guidelines to a limited extent.
-
-Based on the general structure of fCM, the Guidelines are grouped by Fragments, Objects Lifecylce (OLC), Data Model, Goal State, and Compliance Checking.
+Based on the general structure of fCM, the Guidelines are grouped by Guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Objects Lifecylce (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Compliance Checking]().
 The first four categories represent the four artifacts of fCM and the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. 
 This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a fragments-first approach or whether the OLC is in the foreground first. This preserves the flexibility of the user.
 
@@ -15,3 +14,7 @@ In general, a guideline consists of three necessary components (ID, Name and Des
 * **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
 * **References:** A list of literature for further information. This includes sources that have led to the formulation and reason for existence of the Guideline.
 
+
+
+# References
+Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.
