@@ -1,20 +1,20 @@
-# F1 - Use fragments to represent a structured part of the process.
+## F1 - Use fragments to represent a structured part of the process.
 **Description:**
 The designer should use a fragment to represent a structured part of a process consisting of activities that are always executed in the same order (or are part of a concurrent execution pattern) without any of them being optional.
 
 **References:** [Hewelt and Weske, 2016], [Haarmann, 2020] 
 
-# F2 - Use a subset of BPMN to model fragments.
+## F2 - Use a subset of BPMN to model fragments.
 **Descriptions:** In fragments, the designer should use the following subset of BPMN elements: activities (including types), start and intermediate events (including types), data objects, control flow, XOR gateway, and annotations. 
 
 **Example:** 
 
 **References:** [Hewelt and Weske, 2016], [Haarmann, 2020] 
 
-# F3 - Use at least one activity for a fragment.
+## F3 - Use at least one activity for a fragment.
 **Description:** A minimal fragment consists of at least one task.
 
-# F4 - Use data objects to model pre- and postconditions.
+## F4 - Use data objects to model pre- and postconditions.
 **Description:** Whenever possible (and known), the designer should add data pre- and postconditions to activities via data objects and states. There is no separate data precondition for a fragment. It is implicitly given by the precondition of its first activity.
 
 **Example:**
@@ -23,7 +23,7 @@ The designer should use a fragment to represent a structured part of a process c
 
 **References:** [Haarmann, 2020], [Haarmann et al., 2020]
 
-# F5 - Deal with multiple data objects for one activity.
+## F5 - Deal with multiple data objects for one activity.
 **Description:** To model a logical AND for input or output data objects, the designer should link all data objects to the activity via a dotted arrow.
 In every other case, the designer should define (an) Input/Output set(s).
 
@@ -31,7 +31,7 @@ In every other case, the designer should define (an) Input/Output set(s).
 
 **References:** [Haarmann et al., 2020]
 
-# F6 - Use start events in initial fragments.
+## F6 - Use start events in initial fragments.
 **Description:** The designer should use start events to indicate the initial fragments of the process. Only the fragments that can be executed right after process instantiation should have a start event.
 
 **Example:**
@@ -40,7 +40,7 @@ In every other case, the designer should define (an) Input/Output set(s).
 
 **References:** [Haarmann, 2020]
 
-# F7 - Do not use end events.
+## F7 - Do not use end events.
 **Description:** The designer should not use BPMN end events in fragments. The process end state is defined via the goal state.
 
 **Motivation:** Although fCM originally had included end events for each fragment [Hewelt and Weske, 2016], they are not used in the current version. This is because the central property of a fragment is the fact that it does not have to be executed to the end.
@@ -48,7 +48,7 @@ The process is terminated only because of data objects that are in special state
 
 **References:** [Haarmann, 2020]
 
-# F8 - Use gateways or multiple fragments to model concurrency and decision.
+## F8 - Use gateways or multiple fragments to model concurrency and decision.
 **Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. However, the designer should not use an XOR gateway at the beginning of a fragment. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway.
 
 **Example:**
@@ -57,12 +57,12 @@ The process is terminated only because of data objects that are in special state
 
 **References:** [Corradini et al., 2018]
 
-# F9 - Minimize complexity.
+## F9 - Minimize complexity.
 **Description:** The designer should model as precise as possible and keep the fragments as small as possible without compromising optionality.
 
 **References:** [Corradini et al., 2018]
 
-# F10 - Limit the use of text annotations.
+## F10 - Limit the use of text annotations.
 **Description:** The designer should limit the use of annotations due to complexity reasons.
 
 **Example:**
@@ -70,7 +70,7 @@ The process is terminated only because of data objects that are in special state
 **References:** [Corradini et al., 2018]
 
 
-# F11 - Label notation elements.
+## F11 - Label notation elements.
 **Description:** The designer should label activities with a combination of one verb (present tense) and one object. Data objects should be labeled via a qualified noun and a state in squared brackets. States should be labeled with past participles using active verbs.
 In general, the designer should try to use short, simple and unique keywords for labeling.
 
@@ -78,7 +78,7 @@ In general, the designer should try to use short, simple and unique keywords for
 
 **References:** [Corradini et al., 2018]
 
-# F12 - Label notation elements.
+## F12 - Label notation elements.
 **Description:** The designer should label activities with a combination of one verb (present tense) and one object. Data objects should be labeled via a qualified noun and a state in squared brackets. States should be labeled with past participles using active verbs.
 In general, the designer should try to use short, simple and unique keywords for labeling.
 
@@ -86,7 +86,7 @@ In general, the designer should try to use short, simple and unique keywords for
 
 **References:** [Corradini et al., 2018]
 
-# F13 - Distinguish between control flow and data flow.
+## F13 - Distinguish between control flow and data flow.
 **Description:** The designer can use multiple dotted arrows per activity for ingoing/outgoing data flow but only one black arrow to model ingoing/outgoing sequence flow.
 
 **Example:**
