@@ -13,7 +13,7 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 * **Description:** This explanation describes the guideline and its content in more detail.
 * **Example:** It is used to visualize the content of the guideline and make it easier to understand. The examples are all based on the Use Case XYZ. However, it is not always possible to provide an helpful example, so this component is optional.
 * **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
-* **References:** A list of literature for further information. This includes sources that have led to the formulation and reason for existence of the guideline.
+* **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
 
 
 
