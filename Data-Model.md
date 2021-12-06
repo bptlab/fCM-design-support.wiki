@@ -60,7 +60,7 @@ In addition, the designer should add goal multiplicities, indicating how many da
 
 ## D6 - Use Consistent Multiplicity Constraints.
 
-**Description:** If a data class is linked to itself via several (indirect) connections in a circle, the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the circle has at least two connections to the other data classes of the circle, no lower bound of A should be greater than any other upper bound of A.
+**Description:** If a data class is linked to itself via several (indirect) connections in a "circle", the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the "circle" has at least two connections to the other data classes of the "circle", no lower bound of A should be greater than any other upper bound of A.
 
 **Example:**
 
