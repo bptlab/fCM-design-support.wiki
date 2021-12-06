@@ -1,3 +1,5 @@
+Fragments represent sub-processes (cf. [F1](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f1---use-fragments-to-represent-a-structured-part-of-the-process)) that are modeled with BPMN elements (cf. [F2](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f2---use-a-subset-of-bpmn-to-model-fragments)). Therefore, some guidelines from [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) are used here, since they also apply to the modeling of fragments. They are marked by the reference [Corradini et al. 2018] in each case.
+
 ## F1 - Use fragments to represent a structured part of the process.
 **Description:**
 The designer should use a fragment to represent a structured part of a process consisting of activities that are always executed in the same order (or are part of a concurrent execution pattern) without any of them being optional.
