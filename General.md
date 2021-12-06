@@ -5,17 +5,17 @@
 * place related elements close to each other to improve understandability. 
 * place elements as symmetric as possible.
 
-**References:** [Corradini et al., 2018], [Moreno-Montes de Oca and Snoeck, 2014], [Avila et al, 2020]
+**References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/General#references), [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki/General#references), [[Avila et al, 2020]](https://github.com/bptlab/fCM-design-support/wiki/General#references)
 
 ## G2 - Use a consistent labeling style.
 **Description:** The designer should label elements as short and as precise as possible. Labels should be placed close (e.g., Data Objects) or inside (e.g., activities) notation elements. The designer should ensure a consistent labeling style among all artifacts. Please find further guidelines on labeling for elements within [fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f11---label-notation-elements) and [OLCs](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#o4---define-meaningful-state-labels) on the respective pages.
 
-**References:** [Corradini et al. 2018], [Avila et al. 2020]
+**References:** [[Corradini et al. 2018]](https://github.com/bptlab/fCM-design-support/wiki/General#references), [[Avila et al. 2020]](https://github.com/bptlab/fCM-design-support/wiki/General#references)
 
 ## G3 - Avoid duplicate elements.
 **Description:** The designer should avoid duplicate elements within one artifact.
 
-**References:** [Moreno-Montes de Oca and Snoeck, 2014]
+**References:** [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki/General#references)
 
 # References
 [Avila et al. 2020] Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review of process modeling guidelines and their empirical support. *Business Process Management Journal*.  
