@@ -49,39 +49,15 @@ The designer should model one OLC for every single data class in the data model.
 ## C5 - Use Data Objects in Fragments Consistently to the Data Classes in the Data Model.
 
 **Description:**
-For each data object used in any fragment, the designer should model exactly one class in the data model.
-Whenever the designer creates data objects of dependent classes in the data model, the creating activity either has to have a data object of the dominant class as precondition or as another created data object in the same output set.
+For each data object used in any fragment, the designer should model exactly one class in the data model.  
+Whenever the designer creates data objects of dependent classes in the data model, the creating activity either has to have a data object of the dominant class as precondition or as another created data object in the same output set (Contextual Batch Processing).  
+For multiplicities in the data model which are greater than 1, the designer has to use List-Dataobjects to model the contextual relation in a fragment (Contextual Object Creation).
 
 **Example:**
 
 **Motivation:**
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
-
-
-
-## C6 - Contextual Object Creation
-
-**Description:**
-
-**Example:**
-
-**Motivation:**
-
-**References:**
-
-
-
-
-## C7 -Contextual Batch Processing
-
-**Description:**
-
-**Example:**
-
-**Motivation:**
-
-**References:**
 
 
 
