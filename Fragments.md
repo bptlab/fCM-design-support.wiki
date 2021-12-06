@@ -51,7 +51,7 @@ The process is terminated only because of data objects that are in special state
 **References:** [Haarmann, 2020]
 
 ## F8 - Use gateways or multiple fragments to model concurrency and decision.
-**Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. However, the designer should not use an XOR gateway at the beginning of a fragment. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway.
+**Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. However, the designer should not use an XOR gateway at the beginning of a fragment. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway. The designer should model a join XOR gateway for each split XOR gateway.
 
 **Example:**
 
