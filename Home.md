@@ -7,7 +7,7 @@ You can find the guidelines and characteristics on the right, each being explain
 The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience with modeling or business processes will only be able to use these guidelines to a limited extent.
 Based on the general structure of fCM, the Guidelines are grouped by Guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Objects Lifecylce (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency).
 The first four categories represent the four artifacts of fCM and the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. 
-This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a process-first approach or other methodologies (cf. [Hewelt et al., 2018]). This preserves the flexibility of the user.
+This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a process-first approach or other methodologies (cf. [[Hewelt et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki#references)). This preserves the flexibility of the user.
 
 In general, a guideline consists of three _required_ components (ID, Name and Description) and three _optional_ components (Example, Motivation and References). This framework is based on the work of [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki#references) who presented modeling guidelines for BPMN. The closeness of fCM to BPMN motivated to adopt some suggestions and extend the framework in other parts.
 * **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first guideline for fragments. This is only for easier assignment. 
@@ -18,16 +18,22 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 * **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
 
 # Related Work
-The modeling of business processes can be essentially simplified by so-called guidelines. Furthermore, they support the designer especially in the consistency(???) with the modeling rules and thus maintain and improve the correctness and quality of the model [Mendling]. For these reasons, this topic has been an important issue for years. 
-While Mendling focuses only on seven guidelines that are independent of the modeling language, Alvadira has addressed a more comprehensive list for Business Process Model and Notation (BPMN).
-Corradini et al. introduced a very structured approach and defined a Guideline by an ID, a name, an example and references. Furthermore, the authors emphasize the necessity of guidelines with regard to an automated verification of models with the help of a tool.
-XYZ chooses an approach to define guidelines based on common problems encountered in BPMN models and formulate solutions for them.
+Modeling business processes can be essentially simplified by so-called guidelines. Formulated as simple suggestions, they support the designer especially in terms of consistency and integrity of the process model [[Avila et al. 2020]](https://github.com/bptlab/fCM-design-support/wiki#references) while focusing on high quality of the model [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki#references). 
+There are several approaches to defining guidelines. 
+Independent of modeling languages, Mendling et al. [[Mendling et al., 2010]](https://github.com/bptlab/fCM-design-support/wiki#references) provide seven general guidelines to improve "the quality of [process] models, in the sense that these are likely (1) to become comprehensible to various stakeholders and (2) to contain few syntactical errors."
+In contrast, Moreno-Montes de Orcas and Snoeck [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki#references) first identify problems encountered in BPMN models, which then lead to guidelines and recommendations, and Avila et al. [[Avila et al. 2020]](https://github.com/bptlab/fCM-design-support/wiki#references) provides a more comprehensive list of guidelines for BPMN based on a systematic literature review. 
+[Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki#references) introduce a very structured approach and define a guideline by an ID, a name, an example and references. Furthermore, the authors emphasize the necessity of guidelines with regard to an automated verification of models with the help of a tool.
 
-With regard to fCM, such guidelines are missing. Although several works compile the way of modeling in an abstract piecewise way (Steohan, HEwelt, ...), a compact and easy to understand overview is missing. Our work provides this overview of guidelines, which serve as a foundation for the design support tool we are developing. For the specification of the guidelines we take Corradini as a basis and extend the components with a motivation []. 
-
-% Inhaltlich gibt es überschneidungen mit Corradini im Fragment Teil. Und die anderen xyz............????????
+With regard to fCM, such guidelines are missing. Although several works describe the way of modeling [[Hewelt and Weske, 2016; Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki#references), a compact and practicable overview is missing. Our work provides such an overview of guidelines, which serve as a foundation for the design support tool we are developing. 
 
 
 # References
-Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.  
-Hewelt, M., Wolff, F., Mandal, S., Pufahl, L., & Weske, M. (2018). Towards a methodology for case model elicitation. In *Enterprise, Business-Process and Information Systems Modeling* (pp. 181-195). Springer, Cham.
+[Avila et al. 2020] Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review  of process modeling guidelines and their empirical support. *Business Process Management Journal*.  
+[Corradini et al., 2018] ]Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154. 
+[Haarmann, 2020] Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.   
+[Hewelt et al., 2018] Hewelt, M., Wolff, F., Mandal, S., Pufahl, L., & Weske, M. (2018). Towards a methodology for case model elicitation. In *Enterprise, Business-Process and Information Systems Modeling* (pp. 181-195). Springer, Cham. 
+[Hewelt and Weske, 2016] Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham. 
+[Mendling et al., 2010] Mendling, J., Reijers, H. A., & van der Aalst, W. M. (2010). Seven process modeling guidelines (7PMG). *Information and Software Technology*, 52(2), 127-136.  
+[Moreno-Montes de Oca and Snoeck, 2014] Moreno-Montes de Oca, I., & Snoeck, M. (2014). Pragmatic guidelines for business process modeling. *Available at SSRN* 2592983.
+
+
