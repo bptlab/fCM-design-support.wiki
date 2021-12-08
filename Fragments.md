@@ -14,7 +14,9 @@ The designer should use a fragment to represent a structured part of a process c
 **References:** [Hewelt and Weske, 2016], [Haarmann, 2020] 
 
 ## F3 - Use at least one activity for a fragment.
-**Description:** A minimal fragment consists of at least one task.
+**Description:** A minimal fragment consists of at least one task. Often, the designer should include data objects for pre-conditions to enable the activity correctly.
+
+**Example:**
 
 ## F4 - Use data objects to model pre- and postconditions.
 **Description:** Whenever possible (and known), the designer should add data pre- and postconditions to activities via data objects and states. There is no separate data precondition for a fragment. It is implicitly given by the precondition of its first activity.
