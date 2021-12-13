@@ -28,10 +28,15 @@ The designer should use a fragment to represent a structured part of a process c
 **References:** [Haarmann, 2020], [Haarmann et al., 2020]
 
 ## F5 - Deal with multiple data objects for one activity.
-**Description:** To model a logical AND for input or output data objects, the designer should link all data objects to the activity via a dotted arrow.
-In every other case, the designer should define (an) Input/Output set(s).
+**Description:** Depending on the process' context, the designer should choose one out of three options to model the enablement of activities:
+* Logical AND: The designer should use a logical AND if an activity is only enabled when multiple data objects are in a specific state. In this case, the designer should link all data objects to the activity via a dotted arrow.
+* Exclusive OR with (multiple sets of) different data objects: When different logical ANDs enable an activity, the designer should define (an) Input/Output set(s).
+* Same data object but different states: If the input condition of an activity consists of only one exclusive or of the same data object, the designer should note the data objects once and define a logical expression in the state brackets as following:
+    * All states are allowed: [*]
+    * A set of states is allowed: [state1 | state2]
 
 **Example:**
+
 
 **References:** [Haarmann et al., 2020]
 
