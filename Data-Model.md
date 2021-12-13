@@ -24,7 +24,7 @@ The designer should specify a case class in every fCM data model. The case class
 ## D3 - Connect the Case Class to Every Other Class.
 
 **Description:**
-The designer should directly or indirectly connect every class in the data model to the case class via existential associations. Beyond that, the designer may use any number of additional associations between classes.
+The designer should directly or indirectly connect every class in the data model to the case class via existential associations. 
 
 **Example:**
 
@@ -40,7 +40,7 @@ When every class in the data model is directly or indirectly connected to the ca
 
 **Description:**
 The designer should define multiplicities on each association in the data model. They should be as specific/narrow as possible.
-In addition, the designer should add goal multiplicities, indicating how many data objects of each class have to be associated with each other in order to represent a valid final state.
+In addition, the designer can add goal multiplicities, indicating how many data objects of each class have to be associated with each other in order to represent a valid final state.
 
 **Example:**
 
