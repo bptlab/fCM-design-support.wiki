@@ -50,7 +50,7 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 
 ## D5 - Use States instead of Attributes for Important Data Changes.
 
-**Description:** The designer can use attributes if required. However, important and essential information for the process should be encoded in DO states. Attributes should be used for continuous values.
+**Description:** Important and essential information for the process should be encoded in data object states. However, the designer can use attributes if required. For instance, attributes must be used for continuous values.
 
 **Example:**
 
