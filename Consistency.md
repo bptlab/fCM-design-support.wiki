@@ -8,12 +8,10 @@ The designer should assure that all states included in the goal state are also i
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
-
-
-## C2 - Use Labels of Data Objects Consistently in OLCs and Fragments.
+## C2 - Data Classes in the Fragments should match the Data Model
 
 **Description:**
-The designer should assure that each data object used in a fragment belongs to an OLC. Each state label used for a data object in a fragment should also be modeled as a state in the corresponding OLC.
+The designer should ensure that the classes of all data objects used in the fragments can be found in the data model.
 
 **Example:**
 
@@ -21,11 +19,10 @@ The designer should assure that each data object used in a fragment belongs to a
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
 
-
-## C3 - Use State Transitions of Data Objects Consistently in OLCs and Fragments.
+## C3 - Use State Transitions of Data Objects consistently in OLCs and Fragments.
 
 **Description:**
-The designer should assure that each fragment is executable, i.e., each state transition in the fragments should correspond to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".
+Each state label used for a data object in a fragment should also be modeled as a state in the corresponding OLC. The designer should ensure that each state transition in the fragments corresponds to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".
 
 **Example:**
 
@@ -37,7 +34,7 @@ The designer should assure that each fragment is executable, i.e., each state tr
 ## C4 - Use Data Classes Consistently in OLC and Data Model.
 
 **Description:**
-The designer should model one OLC for every single data class in the data model.
+The designer should model exactly one OLC for every single data class in the data model.
 
 **Example:**
 
@@ -45,18 +42,24 @@ The designer should model one OLC for every single data class in the data model.
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
 
+## C5 - Provide Context Data Objects from Data Model on Data Object Creation in Fragments.
 
-## C5 - Use Data Objects in Fragments Consistently to the Data Classes in the Data Model.
-
-**Description:**
-For each data object used in any fragment, the designer should model exactly one class in the data model.  
-Whenever the designer creates data objects of dependent classes in the data model, the creating activity either has to have a data object of the dominant class as precondition or as another created data object in the same output set (Contextual Batch Processing).  
-For multiplicities in the data model which are greater than 1, the designer has to use List-Dataobjects to model the contextual relation in a fragment (Contextual Object Creation).
+**Description:** 
+For each existential association, i.e., associations with lower bounds of 1 or greater, whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
 
 **Example:**
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
+
+## C6 - Provide Context Data Objects from Data Model on List Object Reading in Fragments.
+
+**Description:** 
+Whenever the designer creates an activity that reads a list data object, the activity should read a data object from a context class (Contextual Batch Processing).
+
+**Example:**
+
+**References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
 
 
