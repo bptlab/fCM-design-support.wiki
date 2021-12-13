@@ -1,7 +1,7 @@
 ## GS1 - Use a Disjunctive Normal Form to Model Goal States.
 
 **Description:**
-The designer should use a disjunctive normal form consisting of data objects in object lifecycle states to define a goal state indicating when a case instance may terminate.
+The designer should model the goal state as disjunctive normal form of data objects in object lifecycle states. The goal state indicates when a case instance may be terminated.
 
 **Example:**
 
