@@ -48,21 +48,21 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 
 
 
-## D5 - Use Attributes wisely.
+## D5 - Use States instead of Attributes for Important Data Changes.
 
 **Description:** The designer can use attributes if required. However, important and essential information for the process should be encoded in DO states. Attributes should be used for continuous values.
 
 **Example:**
 
-**Motivation:** Fragment-based Case Management is highly data-driven. Therefore, important changes in data should be visible to designers and knowledge workers. Attributes can be used for automated decisions. Their use depends on the specific needs, tasks and context of the process model.
+**Motivation:** Fragment-based Case Management is highly data-driven. Therefore, important changes in data should be visible to designers and knowledge workers as states. Attributes can be used for automated decisions and to provide context information to the knowledge worker. Their use depends on the specific needs, tasks and context of the process model.
 
 
 
-## D6 - Use Consistent Multiplicity Constraints.
+## D6 - Use Consistent Multiplicities.
 
-**Description:** If a data class is linked to itself via several (indirect) connections in a "circle", the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the "circle" has at least two connections to the other data classes of the "circle", no lower bound of A should be greater than any other upper bound of A.
+**Description:** Multiplicity constraints should not contradict themselves. 
 
-**Example:**
+**Example:** If a data class is linked to itself via several (indirect) connections in a "circle", the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the "circle" has at least two connections to the other data classes of the "circle", no lower bound of A should be greater than any other upper bound of A.
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
