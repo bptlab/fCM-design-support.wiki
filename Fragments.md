@@ -35,6 +35,8 @@ The designer should use a fragment to represent a structured part of a process c
     * All states are allowed: [*]
     * One state out of a set of states is allowed: [state1 | state2]
 
+The designer should apply the same rules to data objects used as output of activities.
+
 **Example:**
 
 
