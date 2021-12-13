@@ -33,7 +33,7 @@ The designer should use a fragment to represent a structured part of a process c
 * Exclusive OR with (multiple sets of) different data objects: When different logical ANDs enable an activity, the designer should define (an) Input/Output set(s).
 * Same data object but different states: If the input condition of an activity consists of only one exclusive or of the same data object, the designer should note the data objects once and define a logical expression in the state brackets as following:
     * All states are allowed: [*]
-    * A set of states is allowed: [state1 | state2]
+    * One state out of a set of states is allowed: [state1 | state2]
 
 **Example:**
 
