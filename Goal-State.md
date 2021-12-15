@@ -4,7 +4,7 @@
 The designer should model the goal state as disjunctive normal form of data objects in object lifecycle states. The goal state indicates when a case instance may be terminated.
 
 **Example:**
-![Example_GS2](https://github.com/bptlab/fCM-design-support/wiki/examples/GS1.png)
+![Example_GS1](https://github.com/bptlab/fCM-design-support/wiki/examples/GS1.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#references)  
