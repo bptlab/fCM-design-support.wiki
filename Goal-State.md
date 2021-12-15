@@ -14,7 +14,7 @@ Note: In the literature, goal states are also referred to as goal specifications
 **Description:** For the Goal State, it is recommended that all important data object states are specified in order to emphasize contextual interdependencies. This means that the designer should also include those data objects that are actually implicitly given by other data object states.
 
 **Example:**
-![Example_GS2](https://github.com/bptlab/fCM-design-support/wiki/Goal-State/examples/GS2.png)
+![Example_GS2](https://github.com/bptlab/fCM-design-support/wiki/examples/GS2.png)
 
 # References
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *target*, 1, 1.  
