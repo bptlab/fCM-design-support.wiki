@@ -4,6 +4,7 @@
 The designer should use an Object Lifecycle (OLC) consisting of at least one state represented by a circle. Per data object there should exist only one OLC representing all possible state transitions a data object can go through. The designer should model used state transitions in the OLC in fragments. However, this is not necessary.
 
 **Example:**
+![Example_O1](https://github.com/bptlab/fCM-design-support/wiki/examples/O1.png)
 
 **Motivation:**
 The OLC is closely related to the data objects in the fragments. However, the OLC cannot be changed at run-time. Therefore, it should contain all possible transitions of the use case. The OLC can also contain additional state transitions. To better ensure consistency between the OLC and the fragments, this guideline recommends to reflect as many of the status transitions from the OLC also in the fragments.
@@ -18,6 +19,7 @@ The OLC is closely related to the data objects in the fragments. However, the OL
 If applicable, the designer should use state transitions of the case class to indicate important steps/milestones during a case execution.
 
 **Example:**
+![Example_O2](https://github.com/bptlab/fCM-design-support/wiki/examples/O2.png)
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -29,6 +31,7 @@ If applicable, the designer should use state transitions of the case class to in
 The designer should define a state if an activity creates a new data object or if it modifies an existing one.
 
 **Example:**
+![Example_O3](https://github.com/bptlab/fCM-design-support/wiki/examples/O3.png)
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -38,8 +41,6 @@ The designer should define a state if an activity creates a new data object or i
 
 **Description:**
 The designer should use meaningful names for each state. State names should be unique within one OLC. Often, short terms in the past participle or non-active verbs are appropriate to use as state labels.
-
-**Example:**
 
 **References:**
 [[Avila et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -52,6 +53,7 @@ The designer should use meaningful names for each state. State names should be u
 The designer should use black arrows (straight lines and loops) to represent a state transition. Start and end states are implicitly given by the fragments, so the designer does not need to mark them specifically.
 
 **Example:**
+![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O5.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -63,6 +65,7 @@ The designer should use black arrows (straight lines and loops) to represent a s
 The designer should distinctly identify which Data Class an OLC corresponds to.
 
 **Example:**
+![Example_O6](https://github.com/bptlab/fCM-design-support/wiki/examples/O6.png)
 
 **Motivation:**
 An OLC always belongs to a certain data class. This connection can be made clear, for example, by headings or annotations above the OLC. Since no concrete notation exists, the modeler can decide how to clarify the affiliation of the OLC to the data object.
