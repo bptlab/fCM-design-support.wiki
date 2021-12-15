@@ -1,1 +1,3 @@
 This is the wiki page about the use case
+
+[Van Hee et al., 2007] Van Hee, K., Serebrenik, A., Sidorova, N., Voorhoeve, M., & Van Der Werf, J. M. (2007, September). *Modelling with history-dependent petri nets. In International Conference on Business Process Management* (pp. 320-327). Springer, Berlin, Heidelberg.
