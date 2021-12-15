@@ -4,6 +4,7 @@
 The designer should assure that all states included in the goal state are also included in the corresponding OLCs.
 
 **Example:**
+![Example_C1](https://github.com/bptlab/fCM-design-support/wiki/examples/C1.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -14,6 +15,7 @@ The designer should assure that all states included in the goal state are also i
 The designer should ensure that the classes of all data objects used in the fragments can be found in the data model.
 
 **Example:**
+![Example_C2](https://github.com/bptlab/fCM-design-support/wiki/examples/C2.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -25,6 +27,7 @@ The designer should ensure that the classes of all data objects used in the frag
 Each state label used for a data object in a fragment should also be modeled as a state in the corresponding OLC. The designer should ensure that each state transition in the fragments corresponds to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".
 
 **Example:**
+![Example_C3](https://github.com/bptlab/fCM-design-support/wiki/examples/C3.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -37,6 +40,7 @@ Each state label used for a data object in a fragment should also be modeled as 
 The designer should model exactly one OLC for every single data class in the data model.
 
 **Example:**
+![Example_C4](https://github.com/bptlab/fCM-design-support/wiki/examples/C4.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -48,6 +52,7 @@ The designer should model exactly one OLC for every single data class in the dat
 For each existential association, i.e., associations with lower bounds of 1 or greater, whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
 
 **Example:**
+![Example_C5](https://github.com/bptlab/fCM-design-support/wiki/examples/C5.png)
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
@@ -58,6 +63,7 @@ For each existential association, i.e., associations with lower bounds of 1 or g
 Whenever the designer creates an activity that reads a list data object, the activity should read a data object from a context class (Contextual Batch Processing).
 
 **Example:**
+![Example_C6](https://github.com/bptlab/fCM-design-support/wiki/examples/C6.png)
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
