@@ -9,6 +9,11 @@ The designer should model the goal state as disjunctive normal form of data obje
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#references)  
 Note: In the literature, goal states are also referred to as goal specifications or termination conditions.
 
+## GS2 - Include all Relevant Data Objects in the Goal State.
+
+**Description:** For the Goal State, it is recommended that all important data object states are specified in order to emphasize contextual interdependencies. This means that the designer should also include those data objects that are actually implicitly given by other data object states.
+
+**Example:**
 
 # References
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *target*, 1, 1.  
