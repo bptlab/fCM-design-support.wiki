@@ -7,7 +7,7 @@ The designer should use a fragment to represent a structured part of a process c
 **Example:**
 ![Example_F1](https://github.com/bptlab/fCM-design-support/wiki/examples/F1.png)
 
-**References:** [Hewelt and Weske, 2016], [Haarmann, 2020] 
+**References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
 ## F2 - Use a subset of BPMN to model fragments.
 **Descriptions:** In fragments, the designer should use the following subset of BPMN elements: activities (including types), start and intermediate events (including types), data objects, control flow, XOR gateway, and annotations. 
@@ -15,7 +15,7 @@ The designer should use a fragment to represent a structured part of a process c
 **Example:**
 ![Example_F2](https://github.com/bptlab/fCM-design-support/wiki/examples/F2.png)
 
-**References:** [Hewelt and Weske, 2016], [Haarmann, 2020] 
+**References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
 ## F3 - Use at least one activity for a fragment.
 **Description:** A minimal fragment consists of at least one task. Often, the designer should include data objects for pre-conditions to enable the activity correctly (cf. [F4](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f4---use-data-objects-to-model-pre--and-postconditions)).
@@ -31,7 +31,7 @@ The designer should use a fragment to represent a structured part of a process c
 **Example:**
 ![Example_F4](https://github.com/bptlab/fCM-design-support/wiki/examples/F4.png)
 
-**References:** [Haarmann, 2020], [Haarmann et al., 2020]
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F5 - Deal with multiple data objects for one activity.
 **Description:** Depending on the process' context, the designer should choose one out of three options to model the enablement of activities:
@@ -46,7 +46,7 @@ The designer should apply the same rules to data objects used as output of activ
 **Example:**
 ![Example_F5](https://github.com/bptlab/fCM-design-support/wiki/examples/F5.png)
 
-**References:** [Haarmann et al., 2020]
+**References:** [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F6 - Use start events in initial fragments.
 **Description:** The designer should use start events to indicate the initial fragments of the process. Only the fragments that can be executed right after process instantiation should have a start event.
@@ -58,7 +58,7 @@ The designer should apply the same rules to data objects used as output of activ
 **Example:**
 ![Example_F6](https://github.com/bptlab/fCM-design-support/wiki/examples/F6.png)
 
-**References:** [Haarmann, 2020]
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F7 - Do not use end events.
 **Description:** The designer should not use BPMN end events in fragments. The process end state is defined via the goal state.
@@ -69,7 +69,7 @@ The process is terminated only because of data objects that are in special state
 **Example:**
 ![Example_F7](https://github.com/bptlab/fCM-design-support/wiki/examples/F7.png)
 
-**References:** [Haarmann, 2020]
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F8 - Use gateways or multiple fragments to model concurrency and decision.
 **Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. However, the designer should not use an XOR gateway at the beginning of a fragment. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway. The designer should model a join XOR gateway for each split XOR gateway.
@@ -79,17 +79,17 @@ The process is terminated only because of data objects that are in special state
 **Example:**
 ![Example_F8](https://github.com/bptlab/fCM-design-support/wiki/examples/F8.png)
 
-**References:** [Corradini et al., 2018]
+**References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F9 - Minimize complexity.
 **Description:** The designer should model as precise as possible and keep the fragments as small as possible without compromising optionality.
 
-**References:** [Corradini et al., 2018]
+**References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F10 - Limit the use of text annotations.
 **Description:** The designer should limit the use of annotations due to complexity reasons.
 
-**References:** [Corradini et al., 2018]
+**References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 
 ## F11 - Label notation elements.
@@ -99,7 +99,7 @@ In general, the designer should try to use short, simple and unique keywords for
 **Example:**
 ![Example_F11](https://github.com/bptlab/fCM-design-support/wiki/examples/F11.png)
 
-**References:** [Corradini et al., 2018]
+**References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F12 - Distinguish between control flow and data flow.
 **Description:** The designer can use multiple dotted arrows per activity for ingoing/outgoing data flow but only one black arrow to model ingoing/outgoing sequence flow.
@@ -107,7 +107,7 @@ In general, the designer should try to use short, simple and unique keywords for
 **Example:**
 ![Example_F12](https://github.com/bptlab/fCM-design-support/wiki/examples/F12.png)
 
-**References:** [Hewelt and Weske, 2016], [Haarmann, 2020]
+**References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 
 
