@@ -42,9 +42,6 @@ The designer should define a state if an activity creates a new data object or i
 **Description:**
 The designer should use meaningful names for each state. State names should be unique within one OLC. Often, short terms in the past participle or non-active verbs are appropriate to use as state labels.
 
-**Example:**
-![Example_O4](https://github.com/bptlab/fCM-design-support/wiki/examples/O4.png)
-
 **References:**
 [[Avila et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
