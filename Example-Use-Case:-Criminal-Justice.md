@@ -1,3 +1,5 @@
+In the following, the process of criminal justice is described in more detail. It is used for all examples of the listed guidelines.
+
 ## Textual Description
 
 When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us.
