@@ -1,6 +1,7 @@
 ## Textual Description
 
-When a person is charged, a criminal trial takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us.
+When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us.
+
 The process begins with the registration of the defendant. Then the court session is held. The judge announces the sentence and either frees the defendant or sentences him/her to prison. In the latter case, further treatment, such as medical treatment, may be determined and included in the sentence. If the defendant is declared innocent, he or she is released from pretrial detention. 
 If a sentence of imprisonment is appealed, a new session of the court is scheduled and a new sentence is announced. 
 A defendant sentenced to prison is sent to prison to serve the sentence. On the basis of good behavior, a request may be made to reduce the sentence. The corresponding request can either be rejected or accepted. If the sentence reduction is accepted, the sentence is adjusted. 
