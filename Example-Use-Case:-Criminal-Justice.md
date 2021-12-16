@@ -1,8 +1,10 @@
-In the following, the process of criminal justice is described in more detail. It is used for all examples of the listed guidelines.
+In the following, the process of criminal justice is described in more detail and modeled using fragment-based Case Management. It is used to further explain and illustrate certain guidelines.
+
+We decided to go with this use case because the process relies on domain experts' decisions and knowledge. Furthermore, it is highly flexible since there exist several options how the goal can be achieved. Nevertheless, the process is semi-structured because various activities are always executed in a predefined order. Having different knowledge objects such as the sentence and the defendant file, the process can be indicated as data-driven. Depending on different data object states, different process parts are enabled.
 
 ## Textual Description
 
-When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us.
+When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us. The overall process goal is to free or release the defendant. In case of release the sentence has to be served. The process also ends when the defendant dies and the death is determined.
 
 The process begins with the registration of the defendant. Then the court session is held. The judge announces the sentence and either frees the defendant or sentences him/her to prison. In the latter case, further treatment, such as medical treatment, may be determined and included in the sentence. If the defendant is declared innocent, he or she is released from pretrial detention. 
 If a sentence of imprisonment is appealed, a new session of the court is scheduled and a new sentence is announced. 
