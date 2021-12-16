@@ -12,7 +12,7 @@ Note: In the literature, goal states are also referred to as goal specifications
 
 ## GS2 - Include all Relevant Data Objects in the Goal State.
 
-**Description:** For the Goal State, it is recommended that all important data object states are specified in order to emphasize contextual interdependencies. This means that the designer should also include those data objects that are actually implicitly given by other data object states.
+**Description:** For the Goal State, it is recommended that all important data object states are specified in order to emphasize contextual interdependencies. This means that the designer should also include those data object states that are implicitly given by other data object states.
 
 **Example:**
 ![Example_GS2](https://github.com/bptlab/fCM-design-support/wiki/examples/GS2.png)
