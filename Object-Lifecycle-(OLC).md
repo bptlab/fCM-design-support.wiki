@@ -47,7 +47,7 @@ The designer should use meaningful names for each state. State names should be u
 The designer should distinctly identify which data class an OLC corresponds to.
 
 **Example:**
-![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O6.png)
+![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O5.png)
 
 **Motivation:**
 An OLC always belongs to a certain data class. This connection can be made clear, for example, by headings or annotations above the OLC. Since no concrete notation exists, the modeler can decide how to clarify the affiliation of the OLC to the data object in a consistent way.
