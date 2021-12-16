@@ -1,19 +1,15 @@
-## O1 - Model one Object Lifecycle per Data Object.
+## 01 - Use State Transition Diagrams to Model Object Lifecycles
 
-**Description:**
-The designer should use an Object Lifecycle (OLC) consisting of at least one state represented by a circle. Per data object there should exist only one OLC representing all possible state transitions a data object can go through. The designer should model used state transitions in the OLC in fragments. However, this is not necessary.
+**Description:** The designer should use state transition diagrams to model object lifecycles (OLCs). Supported notation elements are: States with labels, transitions without labels, data class label. Designating start states is optional.
 
 **Example:**
 ![Example_O1](https://github.com/bptlab/fCM-design-support/wiki/examples/O1.png)
-
-**Motivation:**
-The OLC is closely related to the data objects in the fragments. However, the OLC cannot be changed at run-time. Therefore, it should contain all possible transitions of the use case. The OLC can also contain additional state transitions. To better ensure consistency between the OLC and the fragments, this guideline recommends to reflect as many of the status transitions from the OLC also in the fragments.
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O2 - Model the Object Lifecyle of the Case Class.
+## O2 - Use the Object Lifecyle of the Case Class to Emphasize Milestones.
 
 **Description:**
 If applicable, the designer should use state transitions of the case class to indicate important steps/milestones during a case execution.
@@ -25,10 +21,9 @@ If applicable, the designer should use state transitions of the case class to in
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O3 - Define States for Data Objects.
+## 03 - Encode Relevant Changes of Data Objects in OLC States.
 
-**Description:**
-The designer should define a state if an activity creates a new data object or if it modifies an existing one.
+**Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions.
 
 **Example:**
 ![Example_O3](https://github.com/bptlab/fCM-design-support/wiki/examples/O3.png)
@@ -46,29 +41,16 @@ The designer should use meaningful names for each state. State names should be u
 [[Avila et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-
-## O5 - Use State Transitions to Represent an Update on a Data Object.
-
-**Description:**
-The designer should use black arrows (straight lines and loops) to represent a state transition. Start and end states are implicitly given by the fragments, so the designer does not need to mark them specifically.
-
-**Example:**
-![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O5.png)
-
-**References:**
-[[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
-
-
-## O6 - Affiliation of OLC to Data Class.
+## O5 - Affiliation of OLC to Data Class.
 
 **Description:**
-The designer should distinctly identify which Data Class an OLC corresponds to.
+The designer should distinctly identify which data class an OLC corresponds to.
 
 **Example:**
-![Example_O6](https://github.com/bptlab/fCM-design-support/wiki/examples/O6.png)
+![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O6.png)
 
 **Motivation:**
-An OLC always belongs to a certain data class. This connection can be made clear, for example, by headings or annotations above the OLC. Since no concrete notation exists, the modeler can decide how to clarify the affiliation of the OLC to the data object.
+An OLC always belongs to a certain data class. This connection can be made clear, for example, by headings or annotations above the OLC. Since no concrete notation exists, the modeler can decide how to clarify the affiliation of the OLC to the data object in a consistent way.
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
