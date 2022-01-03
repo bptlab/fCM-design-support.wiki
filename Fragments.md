@@ -10,7 +10,7 @@ Fragments represent sub-processes (cf. [F2](https://github.com/bptlab/fCM-design
 
 ## F2 - Use fragments to represent a structured part of the process.
 **Description:**
-The designer should use a fragment to represent a structured part of a process. A structured part of a process is indicated by a set of activities with low variability in execution. The process should be split up whenever a decision requires human involvement to determine the further execution path.
+The designer should use a fragment to represent a structured part of a process. A structured part of a process is indicated by a set of activities with low variability in execution. The process should be split up whenever a decision requires human involvement to determine the further execution path. When a fragment is started, the intention should be to execute it till the end, even though in some cases the case may terminate before.
 
 **Motivation:** With too many small fragments, the decision space becomes very complex which makes grasping possible execution paths very difficult.
 
@@ -63,10 +63,10 @@ In addition to BPMN, the following labeling of data objects is allowed:
 **Description:** The designer should not use BPMN end events in fragments. The process termination is defined through the goal state.
 
 **Motivation:** Although fCM originally had included end events for each fragment [Hewelt and Weske, 2016], they are not used in the current version. 
-The process is terminated only because of data objects that are in special states and not because of completed fragments. Therefore, designers should not use end events since they could imply a wrong understanding.
+The process is terminated only because of data objects that are in special states and not because of completed fragments. Therefore, designers should not use end events since they could imply a wrong understanding. 
 
 **Example:** Consider the case when the activity *Finish sentence* has been completed and the data object *Sentence* is in the state *[served]*. However, the defendant dies before he is released. 
-The knowledge worker now selects the lower fragment (Determine death), which is enabled and starts it. After execution of the activity *Determine death* the data object *Defendant* is in the state *[dead]* and the data object *Death certificate* is in the state *[created]*. This combination fulfills the Goal State and the process can thus terminate although the upper fragment is not completely executed. 
+The knowledge worker now selects the lower fragment (Determine death), which is enabled and starts it. After execution of the activity *Determine death* the data object *Defendant* is in the state *[dead]* and the data object *Death certificate* is in the state *[created]*. This combination fulfills the Goal State and the process can thus terminate although the upper fragment is not completely executed. However, when a fragment is started, the intention should be to execute it till the end, even though in some cases the case may terminate before.
 
 ![Example_F7](https://github.com/bptlab/fCM-design-support/wiki/examples/F7.png)
 
