@@ -1,5 +1,5 @@
 This wiki provides an overview of the [general characteristics of fragment-based Case Management (fCM)](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM) and lists concrete guidelines that support and simplify modeling with this approach. 
-For a given business process, this allows designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. Furthermore, they can be used as a basis for a modeling tool and can be checked automatically. The guidelines thus summarize what constitutes a correct fCM model.
+For a given business process, these characteristics allow designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. Furthermore, they can be used as a basis for a modeling tool and can be checked automatically. The guidelines thus summarize what constitutes a correct fCM model.
 
 You can find the guidelines and characteristics on the right, each being explained on a separate wiki page. 
 
@@ -13,7 +13,7 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 * **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first guideline for fragments. This is only for easier assignment. 
 * **Name:** A short, concise name for the guideline that briefly tells the designer what it contains.
 * **Description:** This explanation describes the guideline and its content in more detail.
-* **Example:** It is used to visualize the content of the guideline and to make it easier to understand the guideline. The examples are all based on the Use Case XYZ. However, as it is not always possible to provide a helpful example, this component is optional.
+* **Example:** It is used to visualize the content of the guideline and to make it easier to understand the guideline. The examples are all based on the [Use Case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice). However, as it is not always possible to provide a helpful example, this component is optional.
 * **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
 * **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
 
