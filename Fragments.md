@@ -65,7 +65,9 @@ In addition to BPMN, the following labeling of data objects is allowed:
 **Motivation:** Although fCM originally had included end events for each fragment [Hewelt and Weske, 2016], they are not used in the current version. 
 The process is terminated only because of data objects that are in special states and not because of completed fragments. Therefore, designers should not use end events since they could imply a wrong understanding.
 
-**Example:**
+**Example:** Consider the case when the activity *Finish sentence* has been completed and the data object *Sentence* is in the state *[served]*. However, the defendant dies before he is released. 
+The knowledge worker now selects the lower fragment (Determine death), which is enabled and starts it. After execution of the activity *Determine death* the data object *Defendant* is in the state *[dead]* and the data object *Death certificate* is in the state *[created]*. This combination fulfills the Goal State and the process can thus terminate although the upper fragment is not completely executed. 
+
 ![Example_F7](https://github.com/bptlab/fCM-design-support/wiki/examples/F7.png)
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
