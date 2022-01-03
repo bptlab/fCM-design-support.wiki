@@ -58,6 +58,8 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 
 **Motivation:** Fragment-based Case Management is highly data-driven. Therefore, important changes in data should be visible to designers and knowledge workers as states. Attributes can be used for automated decisions and to provide context information to the knowledge worker. Their use depends on the specific needs, tasks and context of the process model.
 
+**Example:**
+![Example_D5](https://github.com/bptlab/fCM-design-support/wiki/examples/D5.png)
 
 ## D6 - Use Consistent Multiplicities.
 
