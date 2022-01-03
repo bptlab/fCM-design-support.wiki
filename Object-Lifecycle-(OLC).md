@@ -12,7 +12,7 @@
 ## O2 - Use the Object Lifecyle of the Case Class to Emphasize Milestones.
 
 **Description:**
-If applicable, the designer should use state labels of the case class to indicate important steps/milestones during a case execution. [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) provides more information when to use states as milestones.
+If applicable, the designer should use state labels of the case class to indicate important steps/milestones during a case execution. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states as milestones.)
 
 **Example:**
 ![Example_O2](https://github.com/bptlab/fCM-design-support/wiki/examples/O2.png)
@@ -23,7 +23,7 @@ If applicable, the designer should use state labels of the case class to indicat
 
 ## O3 - Encode Relevant Changes of Data Objects in OLC States.
 
-**Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions. [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) provides more information when to use states.
+**Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states.)
 
 **Example:**
 ![Example_O3](https://github.com/bptlab/fCM-design-support/wiki/examples/O3.png)
