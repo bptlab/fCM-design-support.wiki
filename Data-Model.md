@@ -58,7 +58,7 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 
 **Motivation:** Fragment-based Case Management is highly data-driven. Therefore, important changes in data should be visible to designers and knowledge workers as states. Attributes can be used for automated decisions and to provide context information to the knowledge worker. Their use depends on the specific needs, tasks and context of the process model.
 
-**Example:** Consider the optional treatment defined in the sentence. If the judge orders a treatment, it is an important step in the process when it is completed. The exact treatment (psychological, physiological, etc.) is instance-specific and should not be defined generally in a state. Therefore it is specified here as an attribute. The state that is reached as soon as the treatment has been completed is assigned to the case class in order to emphasize its importance (cf. O2).
+**Example:** Consider the optional treatment defined in the sentence. If the judge orders a treatment, it is an important step in the process when it is completed. The exact treatment (psychological, physiological, etc.) is instance-specific and should not be defined generally in a state. Therefore it is specified here as an attribute. The state that is reached as soon as the treatment has been completed is assigned to the case class in order to emphasize its importance (cf. [O2](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#o2---use-the-object-lifecyle-of-the-case-class-to-emphasize-milestones)).
 
 ![Example_D5](https://github.com/bptlab/fCM-design-support/wiki/examples/D5.png)
 
