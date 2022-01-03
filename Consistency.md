@@ -38,7 +38,7 @@ The OLC can contain additional state transitions. However, to better ensure cons
 ## C4 - Use Data Classes Consistently in OLC and Data Model.
 
 **Description:**
-The designer should model exactly one OLC for every single data class in the data model.
+The designer should model exactly one OLC for every single data class in the data model. If data classes have the same behavior, the designer can use one OLC for them.
 
 **Example:**
 ![Example_C4](https://github.com/bptlab/fCM-design-support/wiki/examples/C4.png)
