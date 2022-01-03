@@ -52,8 +52,6 @@ In addition to BPMN, the following labeling of data objects is allowed:
 ## F6 - Use start events only in initial fragments.
 **Description:** The designer should use start events to indicate the initial fragments of the process. Only initial fragments can be executed right after case instantiation. They create the case class data object. Thus, they can only be executed once within the same case.
 
-**Example:**
-
 **Motivation:** Originally, start events were used for each fragment [Hewelt and Weske, 2016]. However, they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
 
 **Example:**
