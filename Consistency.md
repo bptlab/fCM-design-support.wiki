@@ -21,10 +21,11 @@ The designer should ensure that the classes of all data objects used in the frag
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
 
-## C3 - Use State Transitions of Data Objects consistently in OLCs and Fragments.
+## C3 - Use State Labels and State Transitions of Data Objects consistently in OLCs and Fragments.
 
 **Description:**
-Each state label used for data objects in fragments should also be modeled as state in the corresponding OLC. The designer should ensure that each state transition in the fragments corresponds to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".  
+Each state *label* used for data objects in fragments should also be modeled as a state in the corresponding OLC. The OLC can contain more states than shown in the fragments.  
+The designer should ensure that each state *transition* in the fragments corresponds to a state transition in the related OLC. This dependency is also called "Object Behavior Conformance".  
 The OLC can contain additional state transitions. However, to better ensure consistency between the OLC and the fragments, most state transitions should be included in the fragments. 
 
 **Example:**
@@ -67,7 +68,13 @@ Whenever the designer creates an activity that reads a list data object, the act
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
+## C7 - Model the Goal State in the Fragments.
 
+**Description:** The designer should include each state of the Goal State, i. e., every part of the disjunctive normal form, in the fragments. 
+
+**Example:**
+
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
 # References
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *target*, 1, 1.  
