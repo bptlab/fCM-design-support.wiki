@@ -1,4 +1,4 @@
-## 01 - Use State Transition Diagrams to Model Object Lifecycles
+## O1 - Use State Transition Diagrams to Model Object Lifecycles
 
 **Description:** The designer should use state transition diagrams to model object lifecycles (OLCs). Supported notation elements are: States with labels, transitions without labels, data class label. Designating start states is optional.
 
@@ -21,7 +21,7 @@ If applicable, the designer should use state transitions of the case class to in
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## 03 - Encode Relevant Changes of Data Objects in OLC States.
+## O3 - Encode Relevant Changes of Data Objects in OLC States.
 
 **Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions.
 
