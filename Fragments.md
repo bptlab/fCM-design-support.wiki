@@ -80,7 +80,7 @@ The knowledge worker now selects the lower fragment (Determine death), which is 
 
 **References:** [[Moody, 2009]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F9 - Do not use gateways at the beginning of a fragment
+## F9 - Do not use gateways at the beginning of a fragment.
 Description: The designer should not use a gateway at the beginning of a fragment.
 
 Motivation: During execution, the knowledge worker would have to manually start a gateway instead of an activity. This would have questionable semantics.
