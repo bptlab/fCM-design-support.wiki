@@ -72,8 +72,6 @@ Whenever the designer creates an activity that reads a list data object, the act
 
 **Description:** The designer should include each state of the Goal State, i. e., every part of the disjunctive normal form, in the fragments. 
 
-**Example:**
-
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
 # References
