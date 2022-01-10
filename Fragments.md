@@ -13,7 +13,7 @@ The designer should use a fragment to represent a structured part of a process. 
 **Motivation:** With too many small fragments, the decision space becomes very complex which makes grasping possible execution paths very difficult.
 
 **Example:**
-![Example_F2](https://github.com/bptlab/fCM-design-support/wiki/examples/F2.png)
+![Example_F2](https://github.com/bptlab/fCM-design-support/wiki/examples/F1.png)
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
