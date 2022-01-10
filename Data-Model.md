@@ -43,7 +43,7 @@ Defendant is the case class, each multiplicity besides it has to be at least 1 w
 ## D4 - Define Multiplicities for Associations.
 
 **Description:**
-The designer should define multiplicities on each association in the data model. They should be as specific/narrow as possible.
+The designer should define multiplicities on each association in the data model. They should be as specific/narrow as possible. At least one of the two multiplicities per association should have a positive lower bound to ensure a correct data model.
 In addition, the designer can add goal multiplicities, indicating how many data objects of each class have to be associated with each other in order to represent a valid final state.
 
 **Example:**
