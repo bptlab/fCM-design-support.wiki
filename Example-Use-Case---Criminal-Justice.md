@@ -24,5 +24,5 @@ If at any time the defendant dies, a necropsy will follow to determine death. A 
 ![Goal_State](https://github.com/bptlab/fCM-design-support/wiki/examples/GS1.png)
 
 # References
-[[Van Hee et al., 2007]](https://www.researchgate.net/publication/221586093_Modelling_with_History-Dependent_Petri_Nets) Van Hee, K., Serebrenik, A., Sidorova, N., Voorhoeve, M., & Van Der Werf, J. M. (2007, September). *Modelling with history-dependent petri nets. In International Conference on Business Process Management* (pp. 320-327). Springer, Berlin, Heidelberg.
+[[Van Hee et al., 2007]](https://www.researchgate.net/publication/221586093_Modelling_with_History-Dependent_Petri_Nets) Van Hee, K., Serebrenik, A., Sidorova, N., Voorhoeve, M., & Van Der Werf, J. M. (2007, September). *Modelling with history-dependent petri nets. In International Conference on Business Process Management* (pp. 320-327). Springer, Berlin, Heidelberg.  
 [[bpb, 2018]](https://www.bpb.de/politik/hintergrund-aktuell/267620/schoeffen-als-richter-im-namen-des-volkes) Bundeszentral für politische Bildung (2018, April). *Schöffen als Richter: Im Namen des Volkes*. Retrieved from https://www.bpb.de/politik/hintergrund-aktuell/267620/schoeffen-als-richter-im-namen-des-volkes on 2022-01-10
