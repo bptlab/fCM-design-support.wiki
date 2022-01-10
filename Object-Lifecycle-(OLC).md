@@ -1,4 +1,4 @@
-## O1 - Use State Transition Diagrams to Model Object Lifecycles
+## O1 - Use State Transition Diagrams to Model Object Lifecycles.
 
 **Description:** The designer should use state transition diagrams to model object lifecycles (OLCs). Supported notation elements are: States with labels, transitions without labels, data class label. Designating start states is optional.
 
