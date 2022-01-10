@@ -32,6 +32,7 @@ The designer should directly or indirectly connect every class in the data model
 When every class in the data model is directly or indirectly connected to the case class via existential associations, each created data object can always be assigned to exactly one case object.
 
 **Example:**
+Defendant is the case class, each multiplicity besides it has to be at least 1 which is true in this case. This means that the association between Defendant and, for example, Sentence reduction is *existential*.
 ![Example_D3](https://github.com/bptlab/fCM-design-support/wiki/examples/D3.png)
 
 **References:**
