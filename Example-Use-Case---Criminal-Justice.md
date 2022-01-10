@@ -14,7 +14,8 @@ After the sentence is served, treatment is provided if necessary (based on the s
 If at any time the defendant dies, a necropsy will follow to determine death. A death certificate is then issued and several death notices may be published, for example, to inform relatives.
 
 ## Fragments
-![Fragments_Overview](https://github.com/bptlab/fCM-design-support/wiki/examples/fragments.png)
+![Fragments_Overview](https://github.com/bptlab/fCM-design-support/wiki/examples/fragments1.png)
+![Fragments_Overview](https://github.com/bptlab/fCM-design-support/wiki/examples/fragments2.png)
 ## Object Lifecycles
 ![Object_Lifecycle](https://github.com/bptlab/fCM-design-support/wiki/examples/olc.png)
 ## Data Model
@@ -24,3 +25,4 @@ If at any time the defendant dies, a necropsy will follow to determine death. A 
 
 # References
 [[Van Hee et al., 2007]](https://www.researchgate.net/publication/221586093_Modelling_with_History-Dependent_Petri_Nets) Van Hee, K., Serebrenik, A., Sidorova, N., Voorhoeve, M., & Van Der Werf, J. M. (2007, September). *Modelling with history-dependent petri nets. In International Conference on Business Process Management* (pp. 320-327). Springer, Berlin, Heidelberg.
+[[bpb, 2018]](https://www.bpb.de/politik/hintergrund-aktuell/267620/schoeffen-als-richter-im-namen-des-volkes) Bundeszentral für politische Bildung (2018, April). *Schöffen als Richter: Im Namen des Volkes*. Retrieved from https://www.bpb.de/politik/hintergrund-aktuell/267620/schoeffen-als-richter-im-namen-des-volkes on 2022-01-10
