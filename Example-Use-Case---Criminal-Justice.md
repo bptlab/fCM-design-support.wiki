@@ -19,7 +19,7 @@ If at any time the defendant dies, a necropsy will follow to determine death. A 
 ## Object Lifecycles
 ![Object_Lifecycle](https://github.com/bptlab/fCM-design-support/wiki/examples/olc.png)
 ## Data Model
-![Data_Model](https://github.com/bptlab/fCM-design-support/wiki/examples/data_model.jpg)
+![Data_Model](https://github.com/bptlab/fCM-design-support/wiki/examples/data_model.png)
 ## Goal State
 ![Goal_State](https://github.com/bptlab/fCM-design-support/wiki/examples/GS1.png)
 
