@@ -43,13 +43,13 @@ Defendant is the case class, each multiplicity besides it has to be at least 1 w
 ## D4 - Define Multiplicities for Associations.
 
 **Description:**
-The designer should define multiplicities on each association in the data model. They should be as specific/narrow as possible. At least one of the two multiplicities per association should have a positive lower bound greater than zero to ensure a correct data model.
+The designer should define multiplicities on each association in the data model. They should be as specific/narrow as possible while complying with [D3](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d3---connect-the-case-class-to-every-other-class).
 In addition, the designer can add goal multiplicities, indicating how many data objects of each class have to be associated with each other in order to represent a valid final state.
 
 **Example:**
 ![Example_D4](https://github.com/bptlab/fCM-design-support/wiki/examples/D4.png)
 
-**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Snoeck et al., 2003]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
+**References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
 
 
@@ -85,4 +85,3 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 [[Haarmann et al., 2021]](https://link.springer.com/content/pdf/10.1007%2F978-3-030-79382-1_18.pdf) Haarmann, S., Montali, M., & Weske, M. (2021, June). Refining Case Models Using Cardinality Constraints. In *International Conference on Advanced Information Systems Engineering* (pp. 296-310). Springer, Cham.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.  
 [[Montali and Calvanese, 2016]](https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/39UBZ_INST/storage/alma/11/8C/C3/CF/60/E4/41/23/DC/1C/F0/8F/D6/A7/12/E7/preprint-mont-calv-STTT-2016.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220110T135651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=119&X-Amz-Credential=AKIAJN6NPMNGJALPPWAQ%2F20220110%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Signature=48a7dd7675f4ec65e26b75eae3a0542621778dbe394c3400854f918048c47ca2) Montali, M., & Calvanese, D. (2016). Soundness of data-aware, case-centric processes. *International Journal on Software Tools for Technology Transfer*, 18(5), 535-558.  
-[[Snoeck et al., 2003]](https://www.researchgate.net/publication/2871825_Consistency_by_Construction_the_case_of_MERODE) Snoeck, M., Michiels, C., & Dedene, G. (2003, October). Consistency by construction: the case of MERODE. *In International Conference on Conceptual Modeling* (pp. 105-117). Springer, Berlin, Heidelberg.
