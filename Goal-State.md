@@ -1,7 +1,8 @@
 ## GS1 - Use a Disjunctive Normal Form to Model Goal States.
 
 **Description:**
-The designer should model the goal state as disjunctive normal form of data objects in object lifecycle states. The goal state indicates when a case instance may be terminated. Data objects in lifecycle states can be denoted as "Classname[StateA|StateB|...]" with the semantic of "all instances of class 'Classname' are in state 'StateA' or state 'StateB' or ...".
+The designer should model the goal state as disjunctive normal form of data objects in object lifecycle states. The goal state indicates when a case instance may be terminated.  
+Data objects in lifecycle states can be denoted as "(Classname[StateA|StateB|...])" with the semantic of "all instances of class 'Classname' are in state 'StateA' or state 'StateB' or ...". This notation is explicitely supported, as "(Classname[StateA]) ∨ (Classname[StateB]) ∨ ..." has the semantic of "All instances of class 'Classname' are in state 'StateA' or all instances of class 'Classname' are in state 'StateB' ...".
 
 **Example:**
 ![Example_GS1](https://github.com/bptlab/fCM-design-support/wiki/examples/GS1.png)
