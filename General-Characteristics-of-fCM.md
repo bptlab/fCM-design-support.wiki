@@ -14,7 +14,8 @@ The process execution is highly dependent on the (tacit) knowledge of a domain e
 References: [Hewelt and Weske, 2016]
 
 ## Goal-orientation 
-The goal of the process is to gain knowledge/enrich data objects rather than executing/reaching certain activities. Following data-drivenness, process termination is determined by data state instead of previously executed activities. Therefore, the designer should be able to capture this goal with a set of data objects in certain states (cf. [goal state](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#g1---use-a-disjunctive-normal-form-to-model-goal-states)).
+The execution of an fCM process means, above all, that the case object is continuously updated and resolved until a pre-defined process goal is reached, i.e., the situation of the case is resolved. Thus, it is not about working through a predefined list of activities, but rather about selecting specific activities to resolve the case object based on the evolution of the data during the process.
+Therefore, the designer should be able to capture the process goal with a set of data objects in certain states (cf. [goal state](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#g1---use-a-disjunctive-normal-form-to-model-goal-states)).
 
 References: [Haarmann, 2020], [Haarmann, 2021]
 
