@@ -9,7 +9,7 @@
 > [[Object Lifecycle (OLC)]]  
 > [[Data Model]]  
 > [[Goal State]]  
-> [[Consistency]]
+> [[Consistency]]  
 > [[General]]
 
 **Guideline Integration**  
