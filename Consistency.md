@@ -75,6 +75,6 @@ Whenever the designer creates an activity that reads a list data object, the act
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
 # References
-[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *target*, 1, 1.  
+[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *Central-European Workshop on Services and their Composition (ZEUS 2020)*, 1, 1.  
 [[Haarmann and Weske, 2020]](https://www.researchgate.net/profile/Stephan-Haarmann/publication/348567787_Data_Object_Cardinalities_in_Flexible_Business_Processes/links/60096b30a6fdccdcb86c3751/Data-Object-Cardinalities-in-Flexible-Business-Processes.pdf) Haarmann, S., & Weske, M. (2020, September). Data Object Cardinalities in Flexible Business Processes. In *International Conference on Business Process Management* (pp. 380-391). Springer, Cham.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.  
