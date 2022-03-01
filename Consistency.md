@@ -50,7 +50,7 @@ The designer should model exactly one OLC for every single data class in the dat
 ## C5 - Provide Context Data Objects from Data Model on Data Object Creation in Fragments.
 
 **Description:** 
-For each existential association, i.e., associations with lower bounds of 1 or greater, whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
+A dependant class is a class which has an existential association, i.e., associations with lower bounds of 1 or greater, to a context class. Whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
 
 **Example:**
 ![Example_C5](https://github.com/bptlab/fCM-design-support/wiki/examples/C5.png)
