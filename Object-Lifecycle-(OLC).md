@@ -16,6 +16,8 @@ Please have a look at the [OLCs of the criminal justice use case](https://github
 If applicable, the designer should use state labels of the case class to indicate important steps/milestones during a case execution. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states as milestones.)
 
 **Example:**
+In the example [use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles) the data class *Defendant* is defined as the case class because state transitions of related data object references indicate important steps and milestones during case execution. The process describes the the court session and all steps a defendant has to undertake according to the judgement. Important milestones are therefore described via the OLC of the *Defendant* class.
+
 ![Example_O2](https://github.com/bptlab/fCM-design-support/wiki/examples/O2.png)
 
 **References:**
@@ -27,6 +29,8 @@ If applicable, the designer should use state labels of the case class to indicat
 **Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states.)
 
 **Example:**
+State transitions describe the progress of process execution. They also indicate alternatives as shown in the shown OLC below: The data object *Sentence reduction* being in state *requested* can be transitioned to state *rejected* or *accepted*. This is also encoded in the respective fragment shown on the left hand-side.
+
 ![Example_O3](https://github.com/bptlab/fCM-design-support/wiki/examples/O3.png)
 
 **References:**
@@ -48,6 +52,8 @@ The designer should use meaningful names for each state. State names should be u
 The designer should distinctly identify which data class an OLC corresponds to.
 
 **Example:**
+The [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles) has 5 different OLCs as shown below. Each of them includes an identifier (the name of the respective data class).
+
 ![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O5.png)
 
 **Motivation:**
