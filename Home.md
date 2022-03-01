@@ -1,9 +1,20 @@
-This wiki provides an overview of the [general characteristics of fragment-based Case Management (fCM)](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM) and lists concrete guidelines that support and simplify modeling with this approach. 
-For a given business process, these characteristics allow designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. Furthermore, they can be used as a basis for a modeling tool and can be checked automatically. The guidelines thus summarize what constitutes a correct fCM model.
+Modeling processes is difficult [Leopold et al., 2015].
+It takes expertise and experience in modeling processes to create a flawless model that represents reality as accurately as possible [Mendling et al., 2010], but is low enough in complexity to still allow for efficient communication and quick understanding of the process [Weske, 2007].
+Especially the modeling of flexible processes and KiPs is much more complex since their models usually do not cover all details in their basic structure.
+Therefore, guidance during design time is fundamental~\cite{leopold2015learning} to ensure not only the quality of the model but also to improve the user experience.
 
-You can find the guidelines and characteristics on the right, each being explained on a separate wiki page. 
+*Fragment-based Case Management* (fCM) is a hybrid approach to support KiPs [Hewelt and Weske, 2016]. A *case model* in fCM consists of the four artifacts *Fragments*, *Object Lifecycles* (OLCs), *Data Model*, and *Goal State* each of them being modeled using different languages and elements. This as well as consistency constraints between these artifacts makes modeling with fCM extremely challenging even for experts in this field.
 
-# Related Work
+*Guidelines* help to ensure consistency and integrity of process models [Dumas].
+They are ``simple rules formulating desired properties of a model'' [Avila et al., 2020] and can be seen as recommendations and suggestions for modeling tasks. Integrated into a software tool with automated checks, guidelines can be used more efficiently, and users can adapt best practices in modeling quickly through a trial-and-error learning process [Corradini et al., 2018].
+
+This wiki presents an overview and introduction of a guideline integration into the modeling tool *fcm-js* providing valuable design time support for fCM. 
+Based on 36 modeling guidelines specifically designed for fCM, fcm-js supports designers in terms of automated verification, visual modeling, and real-time modeling support. Moreover, it offers various modeling approaches and helps in individual learning journeys reading modeling with fCM.
+
+Besides the concrete [guidelines](https://github.com/bptlab/fCM-design-support/wiki/Guidelines) defining a high model quality, this wiki also includes background information regarding [general characteristics of fCM](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM).
+For a given business process, these characteristics allow designers to first check whether fCM is a suitable modeling language for the process. If this is the case, the guidelines provide assistance for modeling in the form of suggestions. 
+
+## Related Work
 Modeling business processes can be essentially simplified by so-called guidelines. Formulated as simple suggestions, they support the designer especially in terms of consistency and integrity of the process model [[Avila et al. 2020]](https://github.com/bptlab/fCM-design-support/wiki#references) while focusing on high quality of the model [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki#references). 
 There are several approaches to defining guidelines. 
 Independent of modeling languages, Mendling et al. [[Mendling et al., 2010]](https://github.com/bptlab/fCM-design-support/wiki#references) provide seven general guidelines to improve "the quality of [process] models, in the sense that these are likely (1) to become comprehensible to various stakeholders and (2) to contain few syntactical errors."
