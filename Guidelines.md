@@ -13,5 +13,5 @@ In general, a guideline consists of three _required_ components (ID, Name and De
 
 
 # References
-[[Corradini et al., 2018]](https://openportal.isti.cnr.it/data/2018/382375/2018_382375.postprint.pdf) Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.   
+[[Corradini et al., 2018]](https://www.sciencedirect.com/science/article/abs/pii/S0169023X1630341X?casa_token=vYcQO-A5nPkAAAAA:soTgOefroCga4ulAxCH_t4j1C3aSnUP1PPFs1722WyAzP2mQx9e2BeZSUpYAqTmOSTMNO27Zz8o) Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.   
 [[Hewelt et al., 2018]](https://www.researchgate.net/profile/Marcin-Hewelt/publication/325152230_Towards_a_Methodology_for_Case_Model_Elicitation/links/5b238825a6fdcc6974652a47/Towards-a-Methodology-for-Case-Model-Elicitation.pdf) Hewelt, M., Wolff, F., Mandal, S., Pufahl, L., & Weske, M. (2018). Towards a methodology for case model elicitation. In *Enterprise, Business-Process and Information Systems Modeling* (pp. 181-195). Springer, Cham.  
