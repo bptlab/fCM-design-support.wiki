@@ -11,3 +11,6 @@
 > [[Goal State]]  
 > [[Consistency]]
 > [[General]]
+
+**Guideline Integration**  
+> [[Guideline Integration]]
