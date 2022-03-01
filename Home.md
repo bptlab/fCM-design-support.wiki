@@ -1,6 +1,6 @@
 Modeling processes is difficult [[Leopold et al., 2015]](https://github.com/bptlab/fCM-design-support/wiki#references).
 It takes expertise and experience in modeling processes to create a flawless model that represents reality as accurately as possible [[Mendling et al., 2010]](https://github.com/bptlab/fCM-design-support/wiki#references), but is low enough in complexity to still allow for efficient communication and quick understanding of the process [[Weske, 2007]](https://github.com/bptlab/fCM-design-support/wiki#references).
-Especially the modeling of flexible processes and Knowledge intensive Processes (KiPs) is much more complex since their models usually do not cover all details in their basic structure.
+Especially the modeling of flexible processes and *knowledge intensive processes* (KiPs) is much more complex since their models usually do not cover all details in their basic structure.
 Therefore, guidance during design time is fundamental [[Leopold et al., 2015]](https://github.com/bptlab/fCM-design-support/wiki#references) to ensure not only the quality of the model but also to improve the user experience.
 
 *Fragment-based Case Management* (fCM) is a hybrid approach to support KiPs [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki#references). A *case model* in fCM consists of the four artifacts *Fragments*, *Object Lifecycles* (OLCs), *Data Model*, and *Goal State* each of them being modeled using different languages and elements. This as well as consistency constraints between these artifacts makes modeling with fCM extremely challenging even for experts in this field.
@@ -25,15 +25,14 @@ With regard to fCM, such guidelines are missing. Although several works describe
 
 
 # References
-[Avila et al. 2020] Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review  of process modeling guidelines and their empirical support. *Business Process Management Journal*.   
-[Corradini et al., 2018] Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.  
+[[Avila et al., 2020]](https://www.researchgate.net/publication/345436807_A_systematic_literature_review_of_process_modeling_guidelines_and_their_empirical_support) Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review  of process modeling guidelines and their empirical support. *Business Process Management Journal*.   
+[[Corradini et al., 2018]](https://www.sciencedirect.com/science/article/abs/pii/S0169023X1630341X?casa_token=vYcQO-A5nPkAAAAA:soTgOefroCga4ulAxCH_t4j1C3aSnUP1PPFs1722WyAzP2mQx9e2BeZSUpYAqTmOSTMNO27Zz8o) Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. Data & Knowledge Engineering, 113, 129-154.  
 [[Dumas et al., 2013]](http://eprints.ukh.ac.id/id/eprint/280/1/2013_Book_FundamentalsOfBusinessProcessM.pdf) Dumas, M., La Rosa, M., Mendling, J., & Reijers, H. A. (2013). *Fundamentals of business process management* (Vol. 1, p. 2). Heidelberg: Springer.  
-[Haarmann, 2020] Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *Central-European Workshop on Services and their Composition (ZEUS 2020)*, 1, 1.   
-[Hewelt et al., 2018] Hewelt, M., Wolff, F., Mandal, S., Pufahl, L., & Weske, M. (2018). Towards a methodology for case model elicitation. In *Enterprise, Business-Process and Information Systems Modeling* (pp. 181-195). Springer, Cham.  
-[Hewelt and Weske, 2016] Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.  
-[[Leopold et al., 2015]](https://ieeexplore.ieee.org/document/7106381?denied=) Leopold, H., Mendling, J., & Günther, O. (2015). Learning from quality issues of BPMN models from industry. *IEEE software, 33*(4), 26-33.
-[Mendling et al., 2010] Mendling, J., Reijers, H. A., & van der Aalst, W. M. (2010). Seven process modeling guidelines (7PMG). *Information and Software Technology*, 52(2), 127-136.  
-[Moreno-Montes de Oca and Snoeck, 2014] Moreno-Montes de Oca, I., & Snoeck, M. (2014). Pragmatic guidelines for business process modeling. *Available at SSRN* 2592983.
-[[Weske, 2007]](http://eprints.stiperdharmawacana.ac.id/146/1/2007%20-%20%28EBOOK%29%20Business%20Process%20Management%20-%20Concept%20Language%20Architecture.pdf) Mathias Weske. *Business process management architectures.* Springer, 2007
+[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *Central-European Workshop on Services and their Composition (ZEUS 2020)*, 1, 1.   
+[[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In *International Conference on Business Process Management* (pp. 38-54). Springer, Cham.  
+[[Leopold et al., 2015]](https://ieeexplore.ieee.org/document/7106381?denied=) Leopold, H., Mendling, J., & Günther, O. (2015). Learning from quality issues of BPMN models from industry. *IEEE software, 33*(4), 26-33.  
+[[Mendling et al., 2010]](https://eprints.qut.edu.au/12340/1/12340.pdf) Mendling, J., Reijers, H. A., & van der Aalst, W. M. (2010). Seven process modeling guidelines (7PMG). *Information and Software Technology*, 52(2), 127-136.  
+[[Moreno-Montes de Oca and Snoeck, 2014]](https://www.researchgate.net/publication/315434648_Pragmatic_Guidelines_for_Business_Process_Modeling) Moreno-Montes de Oca, I., & Snoeck, M. (2014). Pragmatic guidelines for business process modeling. *Available at SSRN* 2592983.  
+[[Weske, 2007]](http://eprints.stiperdharmawacana.ac.id/146/1/2007%20-%20%28EBOOK%29%20Business%20Process%20Management%20-%20Concept%20Language%20Architecture.pdf) Mathias Weske. *Business process management architectures.* Springer, 2007  
 
 
