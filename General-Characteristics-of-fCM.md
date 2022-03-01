@@ -4,7 +4,7 @@ In general, fCM should be used when the process is semi-structured. That means, 
 References: [Hewelt and Weske, 2016], [Di Ciccio et al, 2015]
 
 ## Data-driven decision space
-Decisions and process progression are highly dependent on data/knowledge obtained during execution rather then previously executed activities. Based on this information, the decision space is defined at each point in time, reducing the number of different options available regarding the continuation of the process. Knowledge in general evolves during process execution, i.e., enriching data objects with discovered knowledge.
+Decisions and process progression are highly dependent on data/knowledge obtained during execution. Based on this information, the decision space is defined at each point in time, reducing the number of different options available regarding the continuation of the process. Knowledge in general evolves during process execution, i.e., enriching data objects with discovered knowledge.
 
 References: [Haarmann, 2020], [Hewelt and Weske, 2016]
 
@@ -14,7 +14,7 @@ The process execution is highly dependent on the (tacit) knowledge of a domain e
 References: [Hewelt and Weske, 2016]
 
 ## Goal-orientation 
-The execution of an fCM process means, above all, that the case object is continuously updated and resolved until a pre-defined process goal is reached, i.e., the situation of the case is resolved. Thus, it is not about working through a predefined list of activities, but rather about selecting specific activities/fragments to resolve the case object based on the evolution of the data during the process.
+The execution of an fCM process means, above all, that the case object is continuously updated and resolved until a (pre-defined) process goal is reached, i.e., the situation of the case is resolved. Thus, it is not about working through a predefined list of activities, but rather about selecting specific activities/fragments to resolve the case object based on the evolution of the data during the process.
 Therefore, the designer should be able to capture the process goal with a set of data objects in certain states (cf. [goal state](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#g1---use-a-disjunctive-normal-form-to-model-goal-states)).
 
 References: [Haarmann, 2020], [Haarmann, 2021]
