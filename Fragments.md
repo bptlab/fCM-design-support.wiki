@@ -66,9 +66,9 @@ These two options are not marked as an output set since both state transitions a
 **References:** [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F6 - Use start events only in initial fragments.
-**Description:** The designer should use start events to indicate the initial fragments of the process. Only initial fragments can be executed right after case instantiation. They create the case class data object. Thus, they can only be executed once within the same case.
+**Description:** The designer should use start events to indicate the initial fragments of the process. Only initial fragments can be executed right after case instantiation. They create the [case class data object](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d2---specify-a-case-class). Thus, they can only be executed once within the same case. Nevertheless, multiple fragments can iclude start events.
 
-**Motivation:** Originally, start events were used for each fragment [Hewelt and Weske, 2016]. However, they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
+**Motivation:** Originally, start events were used for each fragment [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). However, they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
 
 **Example:**
 Consider following example of the [criminal justice use case](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice) showing the start fragment of the process. The fragment is the very beginning of each process execution and therefore contains a start event. 
@@ -90,7 +90,7 @@ The knowledge worker now selects the lower fragment (Determine death), which is 
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F8 - Use gateways or multiple fragments to model concurrency and decision.
+## F8 - Use gateways or multiple fragments to model (automated) decisions.
 **Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway.
 
 **Motivation:** Syntactically, fCM always allows decisions to be modeled using XOR gateways or additional fragments. According to the Semiotic Clarity principle presented in [Moody, 2009], there should be a 1:1 correspondence between semantic constructs and notations to facilitate mental mapping. Therefore, these two notations should be used to clearly distinguish automated and manual decisions in a process.
@@ -110,7 +110,7 @@ Description: The designer should not use a gateway at the beginning of a fragmen
 Motivation: During execution, the knowledge worker would have to manually start a gateway instead of an activity. This would have questionable semantics.
 
 ## F10 - Limit the use of text annotations.
-**Description:** The designer should limit the use of annotations due to complexity reasons.
+**Description:** The designer should limit the use of annotations to reduce complexity and overwhelming when reading the model.
 
 **References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
