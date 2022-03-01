@@ -49,7 +49,7 @@ We recommend to always use pre- and post conditions if possible to allow the dif
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 ## F5 - Use input and output sets for multiple ingoing and outgoing data objects.
-**Description:** If no explicit in- or output sets are provided, pre- and postconditions consisting of multiple data objects require/produce all of the data objects, representing a logical AND. If this is not the desired behavior, the designer should explicitly define in- and output sets.
+**Description:** If no explicit in- or output sets are provided, pre- and postconditions consisting of multiple data objects require/produce all of the data objects, representing a logical AND. If this is not the desired behavior, the designer should explicitly define in- and output sets. Input and output sets are determined, for example, by different shapes as indicators (see example below).
 
 In addition to BPMN, the following labeling of data objects is allowed:
 * "Data Class [state1 | state2]" to indicate that both states are possible for that data object (in respective in- and output sets).
