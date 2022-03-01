@@ -17,6 +17,6 @@
 **References:** [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki/General#references)
 
 # References
-[Avila et al. 2020] Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review of process modeling guidelines and their empirical support. *Business Process Management Journal*.  
-[Corradini et al. 2018] Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. *Data & Knowledge Engineering*, 113, 129-154.  
-[Moreno-Montes de Oca and Snoeck, 2014] Moreno-Montes de Oca, I., & Snoeck, M. (2014). Pragmatic guidelines for business process modeling. *Available at SSRN* 2592983.
+[[Avila et al. 2020]](https://www.researchgate.net/publication/345436807_A_systematic_literature_review_of_process_modeling_guidelines_and_their_empirical_support) Avila, D. T., dos Santos, R. I., Mendling, J., & Thom, L. H. (2020). A systematic literature review of process modeling guidelines and their empirical support. *Business Process Management Journal*.  
+[[Corradini et al. 2018]](https://openportal.isti.cnr.it/data/2018/382375/2018_382375.postprint.pdf) Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable BPMN models. *Data & Knowledge Engineering*, 113, 129-154.  
+[[Moreno-Montes de Oca and Snoeck, 2014]](https://www.researchgate.net/publication/315434648_Pragmatic_Guidelines_for_Business_Process_Modeling) Moreno-Montes de Oca, I., & Snoeck, M. (2014). Pragmatic guidelines for business process modeling. *Available at SSRN* 2592983.
