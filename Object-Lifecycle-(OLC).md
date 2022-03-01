@@ -3,7 +3,8 @@
 **Description:** The designer should use state transition diagrams to model object lifecycles (OLCs). Supported notation elements are: States with labels, transitions without labels, data class label. Designating start states is optional.
 
 **Example:**
-![Example_O1](https://github.com/bptlab/fCM-design-support/wiki/examples/O1.png)
+Please have a look at the [OLCs of the criminal justice use case](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles).
+
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
