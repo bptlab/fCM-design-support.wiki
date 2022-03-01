@@ -23,5 +23,5 @@ References: [Haarmann, 2020], [Haarmann, 2021]
 ## References
 [[Di Ciccio et al, 2015]](https://link.springer.com/article/10.1007/s13740-014-0038-4) Di Ciccio, C., Marrella, A., & Russo, A. (2015). Knowledge-intensive processes: characteristics, requirements and analysis of contemporary approaches. Journal on Data Semantics, 4(1), 29-57.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/profile/Marcin-Hewelt/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution/links/59d730f3458515db19caddfc/A-Hybrid-Approach-for-Flexible-Case-Modeling-and-Execution.pdf) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.  
-[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. target, 1, 1.  
+[[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *Central-European Workshop on Services and their Composition (ZEUS 2020)*, 1, 1.  
 [Haarmann, 2021] Haarmann, S. (2021). WICKR A Joint Semantics for Flexible Business Processes and Data. 
