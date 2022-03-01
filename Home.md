@@ -3,20 +3,6 @@ For a given business process, these characteristics allow designers to first che
 
 You can find the guidelines and characteristics on the right, each being explained on a separate wiki page. 
 
-# Guidelines' Structure
-The guidelines were developed in order to support designers who are already familiar with the domain of business process modeling but lack knowledge/understanding of fCM. Users without any previous experience in modeling or business processes will only be able to use these guidelines to a limited extent.
-Based on the general structure of fCM, the guidelines are grouped by guidelines for [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments), [Object Lifecycles (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)), [Data Models](https://github.com/bptlab/fCM-design-support/wiki/Data-Model), [Goal State](https://github.com/bptlab/fCM-design-support/wiki/Goal-State), and [Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency).
-These four categories represent the four artifacts of fCM while the fifth category represents suggestions for cross-artifact modeling, i.e., dependencies between, for example, OLC and the fragments. Furthermore, there are [general guidelines](https://github.com/bptlab/fCM-design-support/wiki/General) for general modeling independent of the specific artifact.
-This grouping supports the designer in every way of modeling. It does not matter whether modeling is based on a process-first approach or other methodologies (cf. [[Hewelt et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki#references)). This preserves the flexibility of the user.
-
-In general, a guideline consists of three _required_ components (ID, Name and Description) and three _optional_ components (Example, Motivation and References). This framework is based on the work of [[Corradini et al.]](https://github.com/bptlab/fCM-design-support/wiki#references) who presented modeling guidelines for BPMN. The closeness of fCM to BPMN motivated to adopt some suggestions and extend the framework in other parts.
-* **ID**: A combination of a letter (first letter of the artifact) and a number uniquely identifies a guideline. For example, "F1" for the first guideline for fragments. This is only for easier assignment. 
-* **Name:** A short, concise name for the guideline that briefly tells the designer what it contains.
-* **Description:** This explanation describes the guideline and its content in more detail.
-* **Example:** It is used to visualize the content of the guideline and to make it easier to understand the guideline. The examples are all based on the [Use Case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). However, as it is not always possible to provide a helpful example, this component is optional.
-* **Motivation:** Some guidelines cannot be derived directly from fCM, because the modeling approach often allows several ways to model a situation. However, based on the context and content of the process, one option should be preferred. The rationale for this is provided in this component.
-* **References:** A list of literature for further information. This includes sources that have led to the theoretical foundation and formulation of the guideline.
-
 # Related Work
 Modeling business processes can be essentially simplified by so-called guidelines. Formulated as simple suggestions, they support the designer especially in terms of consistency and integrity of the process model [[Avila et al. 2020]](https://github.com/bptlab/fCM-design-support/wiki#references) while focusing on high quality of the model [[Moreno-Montes de Oca and Snoeck, 2014]](https://github.com/bptlab/fCM-design-support/wiki#references). 
 There are several approaches to defining guidelines. 
