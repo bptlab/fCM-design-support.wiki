@@ -4,7 +4,7 @@
 > [[General Characteristics of fCM]]  
 > [[Example Use Case   Criminal Justice]]
 
-**Guidelines**  
+**[[Guidelines]]**  
 > [[Fragments]]  
 > [[Object Lifecycle (OLC)]]  
 > [[Data Model]]  
@@ -12,5 +12,4 @@
 > [[Consistency]]  
 > [[General]]
 
-**Guideline Integration**  
-> [[Guideline Integration]]
+**[[Guideline Integration]]**
