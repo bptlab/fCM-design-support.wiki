@@ -135,7 +135,7 @@ In general, the designer should try to use short, simple and unique keywords for
 
 
 # References
-[[Corradini et al., 2018]]() Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable  BPMN models. Data & Knowledge Engineering, 113, 129-154.  
+[[Corradini et al., 2018]](https://openportal.isti.cnr.it/data/2018/382375/2018_382375.postprint.pdf) Corradini, F., Ferrari, A., Fornari, F., Gnesi, S., Polini, A., Re, B., & Spagnolo, G. O. (2018). A guidelines framework for understandable  BPMN models. Data & Knowledge Engineering, 113, 129-154.  
 [[Haarmann, 2020]](http://ceur-ws.org/Vol-2839/paper1.pdf) Haarmann, S. (2020). Fragment-Based Case Management Models: Metamodel, Consistency, and Correctness. *Central-European Workshop on Services and their Composition (ZEUS 2020)*, 1, 1.  
 [[Haarmann et al., 2020]](https://arxiv.org/pdf/2012.02245.pdf) Haarmann, S., Montali, M., & Weske, M. (2020). Technical Report: Refining Case Models Using Cardinality Constraints. arXiv preprint arXiv:2012.02245.  
 [[Hewelt and Weske, 2016]](https://www.researchgate.net/publication/307585126_A_Hybrid_Approach_for_Flexible_Case_Modeling_and_Execution) Hewelt, M., & Weske, M. (2016, September). A hybrid approach for flexible case modeling and execution. In International Conference on Business Process Management (pp. 38-54). Springer, Cham.  
