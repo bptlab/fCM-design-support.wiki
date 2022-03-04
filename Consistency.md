@@ -24,8 +24,8 @@ Each fragment of the [example use case of criminal justice](https://github.com/b
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
-<a name="c3"></a>
 ## C3 - Use State Labels and State Transitions of Data Objects consistently in OLCs and Fragments.
+<a name="c3"></a>
 
 **Description:**
 Each state *label* used for data objects in fragments should also be modeled as a state in the corresponding OLC. The OLC can contain more states than shown in the fragments.  
