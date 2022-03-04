@@ -1,4 +1,4 @@
-## C1 - Make the Goal State a Subset of the OLCs.
+## <a name="c1"></a>C1 - Make the Goal State a Subset of the OLCs.
 
 **Description:**
 The designer should assure that all states included in the goal state are also included in the corresponding OLCs.
@@ -11,7 +11,7 @@ Consider the [example use case of criminal justice](https://github.com/bptlab/fC
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
-## C2 - Data Classes in the Fragments should match the Data Model
+## <a name="c2"></a>C2 - Data Classes in the Fragments should match the Data Model
 
 **Description:**
 The designer should ensure that the classes of all data objects used in the fragments can be found in the data model.
@@ -24,7 +24,7 @@ Each fragment of the [example use case of criminal justice](https://github.com/b
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
-## <a name="c3"></a> C3 - Use State Labels and State Transitions of Data Objects consistently in OLCs and Fragments.
+## <a name="c3"></a>C3 - Use State Labels and State Transitions of Data Objects consistently in OLCs and Fragments.
 
 **Description:**
 Each state *label* used for data objects in fragments should also be modeled as a state in the corresponding OLC. The OLC can contain more states than shown in the fragments.  
@@ -40,7 +40,7 @@ The activity *Free defendant* performs a state transition on the data object *De
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
 
-## C4 - Use Data Classes Consistently in OLC and Data Model.
+## <a name="c4"></a>C4 - Use Data Classes Consistently in OLC and Data Model.
 
 **Description:**
 The designer should model exactly one OLC for every single data class in the data model. If data classes have the same behavior, the designer can use one OLC for them.
@@ -54,7 +54,7 @@ As shown below, each OLC can be mapped to one data class defined in the data mod
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
 
 
-## C5 - Provide Context Data Objects from Data Model on Data Object Creation in Fragments.
+## <a name="c5"></a>C5 - Provide Context Data Objects from Data Model on Data Object Creation in Fragments.
 
 **Description:** 
 A dependant class is a class which has an existential association, i.e., associations with lower bounds of 1 or greater, to a context class. Whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
@@ -67,7 +67,7 @@ Consider the data class *Sentence reduction* defined in the data model of the [e
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
 
-## C6 - Provide Context Data Objects from Data Model on List Object Reading in Fragments.
+## <a name="c6"></a>C6 - Provide Context Data Objects from Data Model on List Object Reading in Fragments.
 
 **Description:** 
 Whenever the designer creates an activity that reads a list data object, the activity should read a data object from a context class (Contextual Batch Processing).
@@ -79,7 +79,7 @@ Consider following fragment shown below. The activity *Pass sentence* reads a li
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
-## C7 - Model the Goal State in the Fragments.
+## <a name="c7"></a>C7 - Model the Goal State in the Fragments.
 
 **Description:** The designer should include each state of the Goal State, i. e., every part of the disjunctive normal form, in the fragments. 
 
