@@ -1,12 +1,12 @@
 Fragments represent sub-processes (cf. [F2](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f2---use-a-subset-of-bpmn-to-model-fragments)) that are modeled with BPMN elements (cf. [F1](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f1---use-fragments-to-represent-a-structured-part-of-the-process)). Therefore, some guidelines from [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) are used here, since they also apply to the modeling of fragments. They are marked by the reference [Corradini et al. 2018].
 
-## F1 - Use a subset of BPMN to model fragments.
+## <a name="f1"></a>F1 - Use a subset of BPMN to model fragments.
 **Description:** In fragments, the designer should use the following subset of BPMN elements: activities (including types), start and intermediate events (including types), data objects, control flow, XOR gateways, and annotations. For further information on these elements please refer to the [BPMN standard documentation](https://www.omg.org/spec/BPMN/2.0/PDF).
 
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
-## F2 - Use fragments to represent a structured part of the process.
+## <a name="f2"></a>F2 - Use fragments to represent a structured part of the process.
 **Description:**
 The designer should use a fragment to represent a structured part of a process. A structured part of a process is indicated by a set of activities with low variability in execution. The process should be split up whenever a decision requires human involvement to determine the further execution path. When a fragment is started, the intention should be to execute it till the end, even though in some cases the case may terminate before.
 
@@ -22,7 +22,7 @@ In comparison, the right fragment consists of a single activity. This expresses 
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
-## F3 - Use at least one activity for a fragment.
+## <a name="f3"></a>F3 - Use at least one activity for a fragment.
 **Description:** A minimal fragment consists of at least one task. Often, the designer should include data objects for pre-conditions to enable the activity correctly (cf. [F4](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f4---use-data-objects-to-model-pre--and-postconditions)).
 
 **Motivation:** Fragments exist to give the knowledge worker the opportunity to select the next activities to be executed. If there are no activities in a fragment, the fragment should not be modeled as such.
@@ -32,7 +32,7 @@ Consider following example of a fragment of the [criminal justice use case](http
 
 ![Example_F3](https://github.com/bptlab/fCM-design-support/wiki/examples/F3.png)
 
-## F4 - Use data objects to model pre- and postconditions.
+## <a name="f4"></a>F4 - Use data objects to model pre- and postconditions.
 **Description:** Whenever possible (and known), the designer should add data pre- and postconditions to activities via data objects and states. There is no separate data precondition for a fragment. It is implicitly given by the precondition of its first activity.
 
 **Motivation:** It is not required to model data conditions since a minimal fragment can consists of only one activity (cf. F3). Nevertheless, it supports process execution in terms of optionality and readability. An activity without any conditions can always be executed but does not add any knowledge/read any data.
@@ -48,7 +48,7 @@ We recommend to always use pre- and post conditions if possible to allow the dif
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F5 - Use input and output sets for multiple ingoing and outgoing data objects.
+## <a name="f5"></a>F5 - Use input and output sets for multiple ingoing and outgoing data objects.
 **Description:** If no explicit in- or output sets are provided, pre- and postconditions consisting of multiple data objects require/produce all of the data objects, representing a logical AND. If this is not the desired behavior, the designer should explicitly define in- and output sets. Input and output sets are determined, for example, by different shapes as indicators (see example below).
 
 In addition to BPMN, the following labeling of data objects is allowed:
@@ -65,7 +65,7 @@ These two options are not marked as an output set since both state transitions a
 
 **References:** [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F6 - Use start events only in initial fragments.
+## <a name="f6"></a>F6 - Use start events only in initial fragments.
 **Description:** The designer should use start events to indicate the initial fragments of the process. Only initial fragments can be executed right after case instantiation. They create the [case class data object](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d2---specify-a-case-class). Thus, they can only be executed once within the same case. Nevertheless, multiple fragments can iclude start events.
 
 **Motivation:** Originally, start events were used for each fragment [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). However, they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
@@ -77,7 +77,7 @@ Consider following example of the [criminal justice use case](https://github.com
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F7 - Do not use end events.
+## <a name="f7"></a>F7 - Do not use end events.
 **Description:** The designer should not use BPMN end events in fragments. The process termination is defined through the goal state.
 
 **Motivation:** Although fCM originally had included end events for each fragment [Hewelt and Weske, 2016], they are not used in the current version. 
@@ -90,7 +90,7 @@ The knowledge worker now selects the lower fragment (Determine death), which is 
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F8 - Use gateways or multiple fragments to model (automated) decisions.
+## <a name="f8"></a>F8 - Use gateways or multiple fragments to model (automated) decisions.
 **Description:** The designer should use XOR gateways to represent _automated decisions_ since knowledge workers do not necessarily have to get involved. For every decision that requires intervention of knowledge workers, the designer should model additional fragments instead of an XOR gateway.
 
 **Motivation:** Syntactically, fCM always allows decisions to be modeled using XOR gateways or additional fragments. According to the Semiotic Clarity principle presented in [Moody, 2009], there should be a 1:1 correspondence between semantic constructs and notations to facilitate mental mapping. Therefore, these two notations should be used to clearly distinguish automated and manual decisions in a process.
@@ -104,18 +104,18 @@ The three fragments on the bottom model the same decision as a decision taken by
 
 **References:** [[Moody, 2009]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F9 - Do not use gateways at the beginning of a fragment.
+## <a name="f9"></a>F9 - Do not use gateways at the beginning of a fragment.
 Description: The designer should not use a gateway at the beginning of a fragment.
 
 Motivation: During execution, the knowledge worker would have to manually start a gateway instead of an activity. This would have questionable semantics.
 
-## F10 - Limit the use of text annotations.
+## <a name="f10"></a>F10 - Limit the use of text annotations.
 **Description:** The designer should limit the use of annotations to reduce complexity and overwhelming when reading the model.
 
 **References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
 
-## F11 - Label notation elements.
+## <a name="f11"></a>F11 - Label notation elements.
 **Description:** The designer should label activities with a combination of one verb (present tense) and one object. Data objects should be labeled via a qualified noun and a state in squared brackets. States should be labeled using past participles or non-active verbs.
 In general, the designer should try to use short, simple and unique keywords for labeling.
 
@@ -124,7 +124,7 @@ In general, the designer should try to use short, simple and unique keywords for
 
 **References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
-## F12 - Distinguish between control flow and data flow.
+## <a name="f12"></a>F12 - Distinguish between control flow and data flow.
 **Description:** The designer can use multiple dotted arrows per activity for ingoing/outgoing data flow but only one black arrow to model ingoing/outgoing sequence flow.
 
 **Example:**
