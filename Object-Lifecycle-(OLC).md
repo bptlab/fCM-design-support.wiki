@@ -1,4 +1,4 @@
-## O1 - Use State Transition Diagrams to Model Object Lifecycles.
+## <a name="o1"></a>O1 - Use State Transition Diagrams to Model Object Lifecycles.
 
 **Description:** The designer should use state transition diagrams to model object lifecycles (OLCs). Supported notation elements are: States with labels, transitions without labels, data class label. Designating start states is optional.
 
@@ -10,7 +10,7 @@ Please have a look at the [OLCs of the criminal justice use case](https://github
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O2 - Use the Object Lifecyle of the Case Class to Emphasize Milestones.
+## <a name="o2"></a>O2 - Use the Object Lifecyle of the Case Class to Emphasize Milestones.
 
 **Description:**
 If applicable, the designer should use state labels of the case class to indicate important steps/milestones during a case execution. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states as milestones.)
@@ -24,7 +24,7 @@ In the example [use case of criminal justice](https://github.com/bptlab/fCM-desi
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O3 - Encode Relevant Changes of Data Objects in OLC States.
+## <a name="o3"></a>O3 - Encode Relevant Changes of Data Objects in OLC States.
 
 **Description:** Whenever the data of a data object changes in a way that is relevant to the process, this should be reflected in a state transition. The designer should model all necessary states for these transitions. (See [D5](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d5---use-states-instead-of-attributes-for-important-data-changes) to get more information when to use states.)
 
@@ -37,7 +37,7 @@ State transitions describe the progress of process execution. They also indicate
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O4 - Define Meaningful State Labels.
+## <a name="o4"></a>O4 - Define Meaningful State Labels.
 
 **Description:**
 The designer should use meaningful names for each state. State names should be unique within one OLC. Often, short terms in the past participle or non-active verbs are appropriate to use as state labels.
@@ -46,7 +46,7 @@ The designer should use meaningful names for each state. State names should be u
 [[Avila et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
 
 
-## O5 - Affiliation of OLC to Data Class.
+## <a name="o5"></a>O5 - Affiliation of OLC to Data Class.
 
 **Description:**
 The designer should distinctly identify which data class an OLC corresponds to.
