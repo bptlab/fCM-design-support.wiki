@@ -4,9 +4,9 @@
 The designer should assure that all states included in the goal state are also included in the corresponding OLCs.
 
 **Example:**
-Consider the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). Each states included in the goal state are also defined in the respective OLCs as shown in the figure below.
+Consider the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). Each state included in the goal state is also defined in the respective OLCs as shown in the figure below.
 
-![Example_C1](https://github.com/bptlab/fCM-design-support/wiki/examples/C1.png)
+![Example_C1](examples/C1.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -19,7 +19,7 @@ The designer should ensure that the classes of all data objects used in the frag
 **Example:**
 Each fragment of the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice) only uses data objects that are also defined in the data model.
 
-![Example_C2](https://github.com/bptlab/fCM-design-support/wiki/examples/C2.png)
+![Example_C2](examples/C2.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -34,7 +34,7 @@ The OLC can contain additional state transitions. However, to better ensure cons
 **Example:**
 The activity *Free defendant* performs a state transition on the data object *Defendant* from state *[innocent]* into state *[free]*. This state transitions is also encoded in the respective OLC.
 
-![Example_C3](https://github.com/bptlab/fCM-design-support/wiki/examples/C3.png)
+![Example_C3](examples/C3.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -48,7 +48,7 @@ The designer should model exactly one OLC for every single data class in the dat
 **Example:**
 As shown below, each OLC can be mapped to one data class defined in the data model.
 
-![Example_C4](https://github.com/bptlab/fCM-design-support/wiki/examples/C4.png)
+![Example_C4](examples/C4.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Consistency#references)
@@ -60,9 +60,9 @@ As shown below, each OLC can be mapped to one data class defined in the data mod
 A dependant class is a class which has an existential association, i.e., associations with lower bounds of 1 or greater, to a context class. Whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
 
 **Example:**
-Consider the data class *Sentence reduction* defined in the data model of the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). It has existential associations to the classes *Defendant* and *Sentence*. If a data object reference is created, for example by the activity *Request sentence reduction* (see fragment, marked in red), the activity must read both data objects *Sentence* and *Defendant* (marked in blue). 
+Consider the data class *Sentence reduction* defined in the data model of the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). It has an existential association to the class *Sentence*. If a data object is created, for example by the activity *Request sentence reduction* (see fragment, marked in red), the activity must read the data object *Sentence* (marked in blue). 
 
-![Example_C5](https://github.com/bptlab/fCM-design-support/wiki/examples/C5.png)
+![Example_C5](examples/C5.png)
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 
@@ -73,9 +73,9 @@ Consider the data class *Sentence reduction* defined in the data model of the [e
 Whenever the designer creates an activity that reads a list data object, the activity should read a data object from a context class (Contextual Batch Processing).
 
 **Example:**
-Consider following fragment shown below. The activity *Pass sentence* reads a list data object *Personal Judgement* and therefore also has to read the data object *Defendant* from the context class.
+Consider the following fragment shown below. The activity *Pass sentence* reads a list data object *Personal Judgement* and therefore also has to read the data object *Defendant* from its context class.
 
-![Example_C6](https://github.com/bptlab/fCM-design-support/wiki/examples/C6.png)
+![Example_C6](examples/C6.png)
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Consistency/#references)
 

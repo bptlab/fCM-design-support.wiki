@@ -7,7 +7,7 @@ In addition, goal multiplicity constraints may be defined using a diamond symbol
 **Example:**
 To give an impression about how a data model can look like, please have a look at the figure shown below: The data model of the case model of the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles).
 
-![Example_D1](https://github.com/bptlab/fCM-design-support/wiki/examples/D1.png)
+![Example_D1](examples/D1.png)
 
 **References:**
 [[Haarmann et al., 2021]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
@@ -19,7 +19,7 @@ To give an impression about how a data model can look like, please have a look a
 The designer should specify a case class in every fCM data model. The case class does not necessarily contain much information and may be an abstract class, however, it is the class that all the other classes are connected to.
 
 **Example:**
-![Example_D2](https://github.com/bptlab/fCM-design-support/wiki/examples/D2.png)
+![Example_D2](examples/D2.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
@@ -34,8 +34,7 @@ The designer should directly or indirectly connect every class in the data model
 When every class in the data model is directly or indirectly connected to the case class via existential associations, each created data object can always be assigned to exactly one case object.
 
 **Example:**
-Defendant is the case class, each multiplicity besides it has to be at least 1 which is true in this case. This means that the association between Defendant and, for example, Sentence reduction is *existential*.
-![Example_D3](https://github.com/bptlab/fCM-design-support/wiki/examples/D3.png)
+![Example_D3](examples/D3.png)
 
 **References:**
 [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
@@ -49,7 +48,9 @@ The designer should define multiplicities on each association in the data model.
 In addition, the designer can add goal multiplicities, indicating how many data objects of each class have to be associated with each other in order to represent a valid final state.
 
 **Example:**
-![Example_D4](https://github.com/bptlab/fCM-design-support/wiki/examples/D4.png)
+In the example, multiplicities are specified for each association. Only for the association between *Personal judgement* and *Sentence* an additional goal multiplicity is specified, meaning that in the end there has to be at least one sentence for each personal judgement in order for the case to terminate. However, since at the personal judgements are made before the sentence, the global multiplicity has to be 0..1.
+
+![Example_D4](examples/D4.png)
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references), [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 
@@ -63,15 +64,15 @@ In addition, the designer can add goal multiplicities, indicating how many data 
 
 **Example:** Consider the optional treatment defined in the sentence. If the judge orders a treatment, it is an important step in the process when it is completed. The exact treatment (psychological, physiological, etc.) is instance-specific and should not be defined generally in a state. Therefore it is specified here as an attribute. The state that is reached as soon as the treatment has been completed is assigned to the case class in order to emphasize its importance (cf. [O2](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#o2---use-the-object-lifecyle-of-the-case-class-to-emphasize-milestones)).
 
-![Example_D5](https://github.com/bptlab/fCM-design-support/wiki/examples/D5.png)
+![Example_D5](examples/D5.png)
 
 ## D6 - Use Consistent Multiplicities.
 
 **Description:** Multiplicity constraints should not contradict themselves. 
 
-**Example:** If a data class is linked to itself via several (indirect) connections in a "circle", the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the "circle" has at least two connections to the other data classes of the "circle", no lower bound of A should be greater than any other upper bound of A.
+**Example:** If a data class is linked to itself via several (indirect) connections in a "circle", the designer should apply the following rule for multiplicities along this "circle": Since each data class A of the "circle" has at least two connections to the other data classes of the "circle", no lower bound of A should be greater than any other upper bound of A. Concretely, the lower model cannot be correct because a *Sentece* must be connected to exactly six *Personal judgements*. However, a *Defendant* can only be connected to up to five personal judgements which results in a contradiction.
 
-![Example_D6](https://github.com/bptlab/fCM-design-support/wiki/examples/D6.png)
+![Example_D6](examples/D6.png)
 
 **References:** [[Haarmann and Weske, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#references)
 

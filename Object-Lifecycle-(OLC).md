@@ -18,7 +18,7 @@ If applicable, the designer should use state labels of the case class to indicat
 **Example:**
 In the example [use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles) the data class *Defendant* is defined as the case class because state transitions of related data object references indicate important steps and milestones during case execution. The process describes the the court session and all steps a defendant has to undertake according to the judgement. Important milestones are therefore described via the OLC of the *Defendant* class.
 
-![Example_O2](https://github.com/bptlab/fCM-design-support/wiki/examples/O2.png)
+![Example_O2](examples/O2.png)
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -31,7 +31,7 @@ In the example [use case of criminal justice](https://github.com/bptlab/fCM-desi
 **Example:**
 State transitions describe the progress of process execution. They also indicate alternatives as shown in the shown OLC below: The data object *Sentence reduction* being in state *requested* can be transitioned to state *rejected* or *accepted*. This is also encoded in the respective fragment shown on the left hand-side.
 
-![Example_O3](https://github.com/bptlab/fCM-design-support/wiki/examples/O3.png)
+![Example_O3](examples/O3.png)
 
 **References:**
 [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-(OLC)#references)
@@ -52,9 +52,9 @@ The designer should use meaningful names for each state. State names should be u
 The designer should distinctly identify which data class an OLC corresponds to.
 
 **Example:**
-The [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles) has 5 different OLCs as shown below. Each of them includes an identifier (the name of the respective data class).
+The [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice#object-lifecycles) has 4 different OLCs as shown below. Each of them includes an identifier (the name of the respective data class).
 
-![Example_O5](https://github.com/bptlab/fCM-design-support/wiki/examples/O5.png)
+![Example_O5](examples/O5.png)
 
 **Motivation:**
 An OLC always belongs to a certain data class. This connection can be made clear, for example, by headings or annotations above the OLC. Since no concrete notation exists, the modeler can decide how to clarify the affiliation of the OLC to the data object in a consistent way.

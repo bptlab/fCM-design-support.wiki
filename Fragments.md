@@ -18,7 +18,7 @@ The different fragments give an impression of how fragments can be modeled in ge
 The left fragment consists of two activities that are connected with a control flow. This means that the activity *Conduct court session* is always followed by the activity *Pass sentence*. This behavior is quite typical for semi-structured processes, i.e., that a set of activities is executed in a certain order.
 In comparison, the right fragment consists of a single activity. This expresses the fact that the *Appeal* activity is optional and can be selected and executed flexibly at runtime. It therefore also represents a part of the process.
 
-![Example_F2](https://github.com/bptlab/fCM-design-support/wiki/examples/F1.png)
+![Example_F2](examples/F1.png)
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
@@ -30,7 +30,7 @@ In comparison, the right fragment consists of a single activity. This expresses 
 **Example:**
 Consider following example of a fragment of the [criminal justice use case](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice) consisting of one activity and data conditions. The activity *Imprison defendant* is enabled if its pre-condition (data object *Defendant* in state *[sentenced to imprisonment]*) is met. Executing the activity results in a state transition for the data object *Defendant* from state *[sentenced to imprisonment]* to *[imprisoned]*.
 
-![Example_F3](https://github.com/bptlab/fCM-design-support/wiki/examples/F3.png)
+![Example_F3](examples/F3.png)
 
 ## <a name="f4"></a>F4 - Use data objects to model pre- and postconditions.
 **Description:** Whenever possible (and known), the designer should add data pre- and postconditions to activities via data objects and states. There is no separate data precondition for a fragment. It is implicitly given by the precondition of its first activity.
@@ -44,7 +44,7 @@ In contrast, the left fragment is only data flow enabled if and only if the pre-
 
 We recommend to always use pre- and post conditions if possible to allow the differentiation between these two enablements. 
 
-![Example_F4](https://github.com/bptlab/fCM-design-support/wiki/examples/F4.png)
+![Example_F4](examples/F4.png)
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -61,7 +61,7 @@ Consider following execution example of input/output sets of the [criminal justi
 Let's have a look at the post-conditions of the activity *Pass sentence* shown on the right. In both cases the data object *Sentence* is transitioned to state *[announced]*. The data object *Defendant*, however, can be either transitioned into state *[innocent]* (marked in blue, top right) or into state *[sentenced to imprisonment]* (marked in red, bottom right).
 These two options are not marked as an output set since both state transitions are always executed. The alternative of *Defendant* is defined via an OR as explained above.
  
-![Example_F5](https://github.com/bptlab/fCM-design-support/wiki/examples/F5.png)
+![Example_F5](examples/F5.png)
 
 **References:** [[Haarmann et al., 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -73,7 +73,7 @@ These two options are not marked as an output set since both state transitions a
 **Example:**
 Consider following example of the [criminal justice use case](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice) showing the start fragment of the process. The fragment is the very beginning of each process execution and therefore contains a start event. 
 
-![Example_F6](https://github.com/bptlab/fCM-design-support/wiki/examples/F6.png)
+![Example_F6](examples/F6.png)
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -81,12 +81,11 @@ Consider following example of the [criminal justice use case](https://github.com
 **Description:** The designer should not use BPMN end events in fragments. The process termination is defined through the goal state.
 
 **Motivation:** Although fCM originally had included end events for each fragment [Hewelt and Weske, 2016], they are not used in the current version. 
-The process is terminated only because of data objects that are in special states and not because of completed fragments. Therefore, designers should not use end events since they could imply a wrong understanding. 
+The process is terminated only because of data objects that are in special states and not because of completed fragments. Therefore, designers should not use end events since they could imply a wrong understanding while having no value adding semantics. 
 
-**Example:** Consider the case when the activity *Finish sentence* has been completed and the data object *Sentence* is in the state *[served]*. However, the defendant dies before he is released. 
-The knowledge worker now selects the lower fragment (Determine death), which is enabled and starts it. After execution of the activity *Determine death* the data object *Defendant* is in the state *[dead]* and the data object *Death certificate* is in the state *[created]*. This combination fulfills the Goal State and the process can thus terminate although the upper fragment is not completely executed. However, when a fragment is started, the intention should be to execute it till the end, even though in some cases the case may terminate before.
+**Example:** Consider the case when the activity *Request sentence reduction* has been completed. The defendant would be waiting for a decision on that request. However, it might be that by the time a decision is made in that regard, the defendant finishes serving their sentence and gets released, leading to the *Defendant* data object being in state *[released]*, thus fulfilling the Goal State. Therefore, the process could terminate before the decision on the sentence reduction is made. Using an end event at the end of the upper fragment might lead to the assumption that it would be mandatory to finish the fragment before the case could terminate.
 
-![Example_F7](https://github.com/bptlab/fCM-design-support/wiki/examples/F7.png)
+![Example_F7](examples/F7.png)
 
 **References:** [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -100,7 +99,7 @@ Consider following example of the [criminal justice use case](https://github.com
 In the upper fragment the decision whether a treatment has to be conducted is modeled as an automated decision since the fragment includes the XOR gateway.
 The three fragments on the bottom model the same decision as a decision taken by knowledge workers since they actively have to select the fragment containing the activity *Conduct treatment* to enable the control flow.
 
-![Example_F8](https://github.com/bptlab/fCM-design-support/wiki/examples/F8.png)
+![Example_F8](examples/F8.png)
 
 **References:** [[Moody, 2009]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -120,7 +119,7 @@ Motivation: During execution, the knowledge worker would have to manually start 
 In general, the designer should try to use short, simple and unique keywords for labeling.
 
 **Example:**
-![Example_F11](https://github.com/bptlab/fCM-design-support/wiki/examples/F11.png)
+![Example_F11](examples/F11.png)
 
 **References:** [[Corradini et al., 2018]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
@@ -128,7 +127,7 @@ In general, the designer should try to use short, simple and unique keywords for
 **Description:** The designer can use multiple dotted arrows per activity for ingoing/outgoing data flow but only one black arrow to model ingoing/outgoing sequence flow.
 
 **Example:**
-![Example_F12](https://github.com/bptlab/fCM-design-support/wiki/examples/F12.png)
+![Example_F12](examples/F12.png)
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references)
 
