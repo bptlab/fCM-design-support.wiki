@@ -1,8 +1,7 @@
 Fragments represent sub-processes (cf. [F2](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f2---use-a-subset-of-bpmn-to-model-fragments)) that are modeled with BPMN elements (cf. [F1](https://github.com/bptlab/fCM-design-support/wiki/Fragments#f1---use-fragments-to-represent-a-structured-part-of-the-process)). Therefore, some guidelines from [Corradini et al.](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) are used here, since they also apply to the modeling of fragments. They are marked by the reference [Corradini et al. 2018].
 
 ## <a name="f1"></a>F1 - Use a subset of BPMN to model fragments.
-**Description:** In fragments, the designer should use the following subset of BPMN elements: activities (including types), start and intermediate events (including types), data objects, control flow, XOR gateways, and annotations. For further information on these elements please refer to the [BPMN standard documentation](https://www.omg.org/spec/BPMN/2.0/PDF).
-
+**Description:** In fragments, the designer should use the following subset of BPMN elements: activities (including types), start and intermediate events (including types), control flow, XOR gateways, data objects, data associations, and annotations. For further information on these elements please refer to the [BPMN standard documentation](https://www.omg.org/spec/BPMN/2.0/PDF).
 
 **References:** [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references), [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references) 
 
