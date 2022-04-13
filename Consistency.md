@@ -57,7 +57,7 @@ As shown below, each OLC can be mapped to one data class defined in the data mod
 ## <a name="c5"></a>C5 - Provide Context Data Objects from Data Model on Data Object Creation in Fragments.
 
 **Description:** 
-A dependant class is a class which has an existential association, i.e., associations with lower bounds of 1 or greater, to a context class. Whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation).
+A dependent class is a class which has an existential association, i.e., associations with lower bounds of 1 or greater, to a context class. Whenever the designer creates an activity that creates a data object of the dependent class, the activity also should read or create a data object of the context class (Contextual Object Creation). Otherwise, during activity execution, there is no context data object instance to associate the newly created dependent data object instance to, which violates the lower bounds constraint.
 
 **Example:**
 Consider the data class *Sentence reduction* defined in the data model of the [example use case of criminal justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice). It has an existential association to the class *Sentence*. If a data object is created, for example by the activity *Request sentence reduction* (see fragment, marked in red), the activity must read the data object *Sentence* (marked in blue). 
