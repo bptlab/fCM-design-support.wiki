@@ -67,7 +67,7 @@ These two options are not marked as an output set since both state transitions a
 ## <a name="f6"></a>F6 - Use start events only in initial fragments.
 **Description:** The designer should use start events to indicate the initial fragments of the process. Only initial fragments can be executed right after case instantiation. They create the [case class data object](https://github.com/bptlab/fCM-design-support/wiki/Data-Model#d2---specify-a-case-class). Thus, they can only be executed once within the same case. Nevertheless, multiple fragments can iclude start events.
 
-**Motivation:** Originally, start events were used for each fragment [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). However, they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
+**Motivation:** Originally, start events were used for each fragment [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-support/wiki/Fragments#references). However, that way they do not add any semantics to the process model because a fragment is enabled if the data preconditions are fulfilled.
 
 **Example:**
 Consider following example of the [criminal justice use case](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice) showing the start fragment of the process. The fragment is the very beginning of each process execution and therefore contains a start event. 
