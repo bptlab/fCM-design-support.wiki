@@ -4,7 +4,7 @@ We decided to go with this use case because the process relies on domain experts
 
 ## Textual Description
 
-When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case:-Criminal-Justice#references) and has been extended by us. The overall process goal is to free or release the defendant. In case of release the sentence has to be served.
+When a person is charged, a criminal justice process takes place in court, ending with a verdict that either says the defendant will be released or sentenced to prison. This simplified criminal justice process is based on the work of [van Hee et al.](#references) and has been extended by us. The overall process goal is to free or release the defendant. In case of release the sentence has to be served.
 
 The process begins with the registration of the defendant. Afterwards, the court session is held. Depending on the case, up to four lay assessors are part of the court session. Each of them forms a personal judgement. Together with the personal judgement of the judge, a sentence is announced based on a voting that either frees the defendant or sentences them to prison. In case of the latter, further treatment, such as medical treatment, may be determined and included in the sentence. If the defendant is declared innocent, they are released from pretrial detention. 
 If a sentence of imprisonment is appealed, a new session of the court is scheduled and a new sentence is announced. 
